@@ -1,5 +1,215 @@
 [
   {
+    "title": "A new project tries to run iOS apps on Android",
+    "description": "A developer has shown Silike running iOS apps on a Xiaomi 17, presenting the project as a way to bring Apple-platform apps to Android without an iOS firmware image or a virtual machine. Silike says phone apps run directly on the processor, but the announcement offers no benchmarks or list of tested ",
+    "link": "https://ximitimes.com/a-new-project-tries-to-run-ios-apps-on-android-102066/",
+    "date": "2026-12-06T10:55:53.000Z",
+    "source": "XimiTime",
+    "image": "https://ximitimes.com/wp-content/uploads/2026/10/iOS-17-1024x577.webp",
+    "category": "software",
+    "updateType": "firmware",
+    "device": "Xiaomi 17",
+    "isUpdate": true
+  },
+  {
+    "title": "哪个空调品牌售后好？美的87.28分领跑、小米88.61%解决率，3个维度说清+FAQ",
+    "description": "哪个空调品牌售后好？美的87.28分领跑、小米88.61%解决率，3个维度说清+FAQ",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxSGthNm9EWWdsX3Rac1BycGFwdGh0NWVaNEgtNVhra0RydXBGRVk3TEZNbDRPZkN3dXM1ZVJXVURvY25CdS1OQXpySkxzX01VUjFSeWZ0Yk5mV1VTdmN4SDNPSk9MUDVhdHBxclJqR09QZWxCb3lveHkzWXd3Qmc?oc=5",
+    "date": "2026-12-06T10:49:32.000Z",
+    "source": "新浪网",
+    "image": "https://n.sinaimg.cn/default/f8781c75/20260807/jiadian_016.jpeg",
+    "category": "phone"
+  },
+  {
+    "title": "小米18跑分成绩现身，配备第六代骁龙8至尊版",
+    "description": "小米18跑分成绩现身，配备第六代骁龙8至尊版",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXS050SXpxb2dpMENOUFRwS3lWMHJDbjZtQzgyX0ladzludEtGUU1mVTZvcVVkNE0tVXQ1Qm50NGdWTTZsbkhWU3hQX1NST0pOWmViR1FGZHJMVU9LVXo0eFppTk5xQQ?oc=5",
+    "date": "2026-12-06T10:31:55.000Z",
+    "source": "三易生活",
+    "image": "",
+    "category": "iot"
+  },
+  {
+    "title": "【视频】红米汽车要来了：小米汽车小米手机同时宣布涨价",
+    "description": "【视频】红米汽车要来了：小米汽车小米手机同时宣布涨价",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LT2tDTU85NjBJTU12MlB0Mm8wMnhNUUdsaFBsMmZtajAtOWJYcWF2dTV6dnlVTkVCdGZIXy1xMFZoYV9XbmgwY1JOUXRuaVMxbVFEM045dGhmN0k?oc=5",
+    "date": "2026-12-06T10:07:52.000Z",
+    "source": "汽车之家",
+    "image": "",
+    "category": "auto"
+  },
+  {
+    "title": "雷军与求伯君终止投票等一致行动安排，终止后雷军仍为金山软件实控人",
+    "description": "雷军与求伯君终止投票等一致行动安排，终止后雷军仍为金山软件实控人",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TalNESlVFaDMwd0FKWUM5UlRzSjFIY0FVREJDaGpkZnRDZ0JhWmtfRWZSQmtVQTV4Rk55RW5mVkxKV3BfdnpPZldULVVEajRpdktYZXRhNm5UMDdpbS1YNEM4ek9CWW5sWHRYdl9sZw?oc=5",
+    "date": "2026-12-06T09:48:02.000Z",
+    "source": "新浪财经",
+    "image": "https://k.sinaimg.cn/n/sinakd20261206s/275/w1605h1070/20261206/542c-87e62fa2e4d38e68b36e4f0c2f625edc.png/w700d1q75cms.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "今年投出11个IPO，雷军换了打法",
+    "description": "今年投出11个IPO，雷军换了打法",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBd3J4ZXVibktEWUFBaVd4elFiT08wQVRpQzZ0dGdRdC13TEZOdzRSYlZSNFE4anVBUHRQUW5jVXNyN3BTZTlaSzVPZXpDcFE2RVZFOHRicVAwUlRiN3VNT0NaM0VTdHN3bDNvWTRR?oc=5",
+    "date": "2026-12-06T09:03:59.000Z",
+    "source": "新浪财经",
+    "image": "https://k.sinaimg.cn/n/sinakd20261206s/224/w1280h544/20261206/9f6f-e90fe421d7f1f97afaac1b768f436cba.jpg/w700d1q75cms.jpg",
+    "category": "people"
+  },
+  {
+    "title": "23万通勤开谁更省？Model 3和小米SU7电费账单差多少",
+    "description": "23万通勤开谁更省？Model 3和小米SU7电费账单差多少",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtTG9yQUxBOW1hc3BEZ3NDek5aSDM0aEhrWjdUNHk4T0pQQ1hQMzJ5Sk01V0s3c1Q4RGxwSC1FZVpSMTZaRHdNRFlxVVJscE0zMnYwMFpXZFFVc28?oc=5",
+    "date": "2026-12-06T07:31:35.000Z",
+    "source": "汽车之家",
+    "image": "https://www2.autoimg.cn/chejiahaodfs/g33/M09/B9/6E/autohomecar__Chto52sVDgGAQi8FAAJ5_pefmu8867.jpg",
+    "category": "auto"
+  },
+  {
+    "title": "23万买Model 3还是小米SU7？通勤电费单差异在哪",
+    "description": "23万买Model 3还是小米SU7？通勤电费单差异在哪",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lZDhZWnRiQnZSNURCTzJmd3JqUEtUWHdGbUlzQjZPOHFycUxlUUpXYlF6XzhZZDFWVzVETTh0SlQxX213elR3XzVTajFuREV6MlA1RDl5QzlERGxibE5FVHZTNDNtcTV3UGw4?oc=5",
+    "date": "2026-12-06T07:31:21.000Z",
+    "source": "汽车之家",
+    "image": "https://www2.autoimg.cn/chejiahaodfs/g34/M07/C2/32/autohomecar__ChxpWGsVDe2APs0mAAHSrV13E88469.jpg",
+    "category": "auto"
+  },
+  {
+    "title": "小米YU7比Model Y长20cm，家用选空间还是生态？",
+    "description": "小米YU7比Model Y长20cm，家用选空间还是生态？",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tbGpRZzNxY04tY2hjWXRxQnJzeFJmQmhVMDg3OTdkcFFHSGVYT3lFTlZPWllQbk5xeURpOWZuM0dqRmh1TnVTeUNEMU5obkEzQWlac2x4UzVYLVU?oc=5",
+    "date": "2026-12-06T07:19:47.000Z",
+    "source": "汽车之家",
+    "image": "",
+    "category": "auto"
+  },
+  {
+    "title": "周末带娃看四车，小米YU7和Model Y的后备厢差距在哪？",
+    "description": "周末带娃看四车，小米YU7和Model Y的后备厢差距在哪？",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zVE5BNG9FdUNvRVBLZEVQMThueE1FbGNvNWg2TDBOMmpCTDM0SllxX0VrWHNJSE1Ub1V6YzJFbmtkREluVXMwbDd2RjBKUFhZaHBUM2lMREZSblE?oc=5",
+    "date": "2026-12-06T07:14:21.000Z",
+    "source": "汽车之家",
+    "image": "",
+    "category": "auto"
+  },
+  {
+    "title": "小米汽车App上线“圈速排行榜”，支持SU7 Ultra、YU7 GT车型",
+    "description": "小米汽车App上线“圈速排行榜”，支持SU7 Ultra、YU7 GT车型",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WQ3A2bjlwWTc4bUhoTEhVSE5qb2RkUl9PbnRyU1c5WkpLeTdrTDhHcnZINnFuMk90aUg5ekpvQ0pNVk0xVEFOZ0FuTG81SUYzQXRuMXJKOVZ0ZWlIaURRU21WSEdsbTlIRDVnNlRuVjZGZ2N6VXdqZXU2djBhdw?oc=5",
+    "date": "2026-12-06T07:12:00.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/sinakd20261205s/160/w1440h1920/20261205/9982-db027349ee7d1c98b686a9c83b80de7b.png",
+    "category": "auto"
+  },
+  {
+    "title": "拍vlog用什么手机好？3个维度实测小米18 Pro Max、OPPO Find X10、一加Ace 7 Pro+FAQ",
+    "description": "拍vlog用什么手机好？3个维度实测小米18 Pro Max、OPPO Find X10、一加Ace 7 Pro+FAQ",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcERGem50dmE3c1VXekMtdGtyUUlPajdOdks0b09xakhLWWtDRmtpYWNTTzdmNWdJRFZpLWk3eEt1ODEwcERqdVVFREozcmZWUTgwOW9fYXNTQmcwa2o4RVNzM0VQTFRsV2N6Y0FfdHdmRDI1d1FIUXpPMHNJbU1ibg?oc=5",
+    "date": "2026-12-06T06:54:02.000Z",
+    "source": "新浪网",
+    "image": "https://n.sinaimg.cn/default/f8781c75/20260807/shouji_008.jpeg",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi 18 Camera: Dual 200MP Like the Pro, Plus a 75mm Zoom",
+    "description": "Xiaomi 18 Camera: Dual 200MP Like the Pro, Plus a 75mm Zoom",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DemwtQlZCa0lQbmk4OVllemhfNXU2WmlDbnlETGo4YmZCTmVCaDU2SkVUeC1TVDFTTkhLb2xaM19OOEU3bERTWDVETmN4VzdDVDVnQXVYQ2xQbzZG?oc=5",
+    "date": "2026-12-06T06:51:01.000Z",
+    "source": "Memeburn",
+    "image": "https://memeburn.com/wp-content/uploads/2026/12/The-Xiaomi-18-Just-Got-the-Pros-Cameras.-Now-the-Xiaomi-18-Pro-Has-a-Problem.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "【视频】小米su7鹦鹉绿这样升级全套Ultra包围套件",
+    "description": "【视频】小米su7鹦鹉绿这样升级全套Ultra包围套件",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82aERXQmdHTEtnLUhvRklESmlrTjQzUTdwZVJwVjUtZnhmcEFXR1FrR2d6OGtuMWhTZFBZSERVY29ubUFYcnk5TndMdmxqdlZuTTRmVGc3OTZ5X2c?oc=5",
+    "date": "2026-12-06T06:46:05.000Z",
+    "source": "汽车之家",
+    "image": "",
+    "category": "auto"
+  },
+  {
+    "title": "华为、小米都已入局！手机“外挂”又热了 这次能成主流吗",
+    "description": "华为、小米都已入局！手机“外挂”又热了 这次能成主流吗",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4OUh5RW1uTWdKTTkwODFlcE93blZaaThOVDFZRG04WlI2SHB3dUF6NW9KNXZnakVPeEx6WGNyTjhDdDZsb2RBdjZBR2xyR1RZVXVKN3lSbHk?oc=5",
+    "date": "2026-12-06T06:21:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261206/83365209b1a74ddcbb8371e42f7b1d57.png",
+    "category": "phone"
+  },
+  {
+    "title": "Lei Jun's Shunwei Capital Notches 11 IPOs in 2026, Turns CNY 60 Million Bet on Unitree Robotics into Over CNY 15 Billion Paper Gain",
+    "description": "Lei Jun's Shunwei Capital Notches 11 IPOs in 2026, Turns CNY 60 Million Bet on Unitree Robotics into Over CNY 15 Billion Paper Gain",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1anhNRjUzVlhzUTMzRFktTzB3cUNwUUExZ0x5Vkx6d1pGV1Nfc0hZNm9RSUJkSEJ4YzQ4MkxfVDVhVGRaNmlreTFIYjVYTHdEcnZhMkpXeVFCOHJ3ODBDZE1Gb01LR0dpNmNia0x1OUxjc19nVWc?oc=5",
+    "date": "2026-12-06T06:05:00.000Z",
+    "source": "BigGo Finance",
+    "image": "https://img.biggo.com/2k2e7Rkt88LjFAjV5ml8msxP14n7pJJzNAvCvU8zjDU/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzVmNDQzNDdlLWQ1ZTctNDliZS05M2VkLTQxMmZiYzEzMGZkNl8xNzk2NTM3NDI3X2RlZmF1bHQuanBn.jpg",
+    "category": "people"
+  },
+  {
+    "title": "小米YU7传喜讯、小米18未发先火，雷军、卢伟冰有点忙",
+    "description": "小米YU7传喜讯、小米18未发先火，雷军、卢伟冰有点忙",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WbXl5Q3lfd3pBN2FSMHA5VXBnVWNJU3M0TFpUTWxGZHRWTW1UenN4bzZNYkQwN0RGSjhMR0ZYcFBGdENwZzFoMTZsbk5ES3p3ZXlfc2Vhc3NaQlZmdi16aERxdzNIQkVaTWN1elhBeDlXa3VNUWN3ekpsVXZrTWM?oc=5",
+    "date": "2026-12-06T05:41:53.000Z",
+    "source": "新浪财经",
+    "image": "//n.sinaimg.cn/front20261206ac/579/w690h689/20261206/ccbb-f9c72c9343c3c2b9b141c9c6eed676c5.jpg",
+    "category": "people"
+  },
+  {
+    "title": "【视频】新一代小米SU7 Ultra现身工信部，大尾翼和2座版都来了！",
+    "description": "【视频】新一代小米SU7 Ultra现身工信部，大尾翼和2座版都来了！",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sXzVQYkpsejhoT1FoWUpCZk5uNlg5cVhJeWdYTm5Ia1dna1RjUGZyUFp1U0s5VXE0b2lQSDZKNFlsYW0xVVBqcEVSaU1aYnV2SGJ1QkpCVXJvck41UTEyQVk5a0p6ZnpDdXg4?oc=5",
+    "date": "2026-12-06T05:25:26.000Z",
+    "source": "汽车之家",
+    "image": "",
+    "category": "auto"
+  },
+  {
+    "title": "小米和华为选哪个？2026年销量口碑双王之争，3类人群答案截然不同+FAQ",
+    "description": "小米和华为选哪个？2026年销量口碑双王之争，3类人群答案截然不同+FAQ",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZRHRUZUswdC1HbkRoam1Zb3hJdHF3UktnN1dOc3FMRVdPRFhMcVphc2JiMV83cTk2TXNob0EyMzNIN3lzd0ZrTXBBYVBoUkJXM0ZRWFVScW0xbjlfRlF6TFJCcUF5Zm42ajJySmctem55Zw?oc=5",
+    "date": "2026-12-06T04:46:03.000Z",
+    "source": "新浪网",
+    "image": "https://n.sinaimg.cn/default/f8781c75/20260807/shouji_020.jpeg",
+    "category": "phone"
+  },
+  {
+    "title": "【视频】小米SU7 升级这样一套案例你喜欢吗？",
+    "description": "【视频】小米SU7 升级这样一套案例你喜欢吗？",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45NHYyajJibFMxNUFGTzlYTE4yMDZFX0lSRDZ6ODRVVkFRQmQ5M0tlSy1xVUU1SHhWc01ybXNEb2ZYcFpYMDh0WTM0bjc4U1FfNVoySXVkbE1EUFE?oc=5",
+    "date": "2026-12-06T04:30:36.000Z",
+    "source": "汽车之家",
+    "image": "",
+    "category": "auto"
+  },
+  {
+    "title": "小米武汉科技园在光谷开园 聚焦AI与智能制造",
+    "description": "小米武汉科技园在光谷开园 聚焦AI与智能制造",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvR1NzWnZYWTQybHZOeXEzcVplVzRrT3JiS3NoTF9qVC15OEw0U2FZbnVkWHd3bmhDMmJXMjhKZ2JLODNjT25aYWxWU2xoVFI3WGdrRjgzdXhYZFBLbm80UGtwNEVfbHY0QTREc2NWc0Nvdw?oc=5",
+    "date": "2026-12-06T04:22:55.000Z",
+    "source": "荆楚网",
+    "image": "",
+    "category": "phone"
+  },
+  {
+    "title": "雷军系2026年IPO大丰收，已拿下11个IPO了！6000万元投资的宇树，浮盈超百亿元，此前王兴兴现身小米新车发布会，雷军感谢其给了投资机会",
+    "description": "雷军系2026年IPO大丰收，已拿下11个IPO了！6000万元投资的宇树，浮盈超百亿元，此前王兴兴现身小米新车发布会，雷军感谢其给了投资机会",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVmJxUTgyVUVXRFJxdjFwakJzeDFQQ0xHaVQzTTdCRUtVX1RVUXRsWDF4Y3dJRkxUTE5EZlBuUzBsQmk3dllTSWluNGE3bWxNUnhSanBVbG13M2xLaG9Od3FNTjNPQ0JUbjlMc1pUV3JkUkxBckRhWmdzc0NuZjNMeE5mb0hWNnVlX2I0Nw?oc=5",
+    "date": "2026-12-06T03:53:38.000Z",
+    "source": "Sohu",
+    "image": "https://q8.itc.cn/q_70/images03/20261206/780e30da977946efaf3b33c21112f044.jpeg",
+    "category": "iot"
+  },
+  {
+    "title": "小米汽车发布冬季用车指南 检查轮胎与防冻雨刮水",
+    "description": "小米汽车发布冬季用车指南 检查轮胎与防冻雨刮水",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZUVlsd2N5czlmU1hMcjMxWlhENDBOSHgtNV9scG1ua0ZzLUhRQkl0OWNhQ3hXdGdmck1JQldnWERsTGNSdEU5aUlpbXdUeEo0WUpSVkpKLVJJNFo3dE5lZWJhRlNOYTE2Zk0wdDQwd21MTEk?oc=5",
+    "date": "2026-12-06T03:53:24.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/sinakd20261205ac/200/w640h360/20261205/b671-9991449b5ac76e696c469ac695abbd6f.jpg",
+    "category": "auto"
+  },
+  {
     "title": "小米首家城市旗舰店一块玻璃10万 设计独具匠心",
     "description": "小米首家城市旗舰店一块玻璃10万 设计独具匠心",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqaTYyTUg1YlpjekNORkVtYUlKNnF2NzBobVhOdVdveVBWS1N1ZG1nUWM4dFVhckhycndYSFhiclJWVTc1UC1Rd0VXTjI1bW1zeFZIUnQ5SGp6MUZjcEtfZzU3eG5IN0NPa0kwWTVNZHo?oc=5",
@@ -151,6 +361,24 @@
     "source": "新浪网",
     "image": "https://n.sinaimg.cn/default/f8781c75/20260807/shouji_012.jpeg",
     "category": "phone"
+  },
+  {
+    "title": "求伯君点火，雷军把金山做成生意！35年中国式合伙关系最好的结尾",
+    "description": "求伯君点火，雷军把金山做成生意！35年中国式合伙关系最好的结尾",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQkVsbVRickRRb2NrMkRiZzh4WXFtWGtWUnQwbnZxNEVhVWJkaEJWSllDWDZ3SnB6UGpTT2tmWF9XdlBvZVBldWNjcEhpYmJ3T0NfYjJuWW5RYmpRdnRSWmRSYVRBUGpQb1VKcWplaC1YcVRZWm81dERCQm5aT3dqcE1B?oc=5",
+    "date": "2026-12-05T17:23:39.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/sinakd20115/399/w1280h719/20261205/6128-a1c5e6d99a489dd1b21cd2ae9bf3b734.jpg",
+    "category": "people"
+  },
+  {
+    "title": "小米YU7靛石绿开启首批交付，12月限时免费",
+    "description": "小米YU7靛石绿开启首批交付，12月限时免费",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1U0xXempwWHF3MVk2bjhzM3h0ei1oQ0t2c0ZpR0lCR1NabFFoUXpyeEhMOVEzaTl6OXM0aUhOUlhUQ2U3SjFCRC1EY0dRRVo2MEJ2dkg0am9xdFpDLXlITUZUeDM1NnJ2Q2s2cEtPUGFUYlhPa1NqeVJpSlItZw?oc=5",
+    "date": "2026-12-05T14:35:20.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/sinakd20261205s/204/w638h1166/20261205/053e-73411e5db45caac29eedb7ffca0a2ee3.png",
+    "category": "auto"
   },
   {
     "title": "小米YU7靛石绿开启首批交付，12月限时免费",
@@ -4395,253 +4623,5 @@
     "source": "手机新浪网",
     "image": "https://n.sinaimg.cn/default/f8781c75/20260807/qiche_009.jpeg",
     "category": "auto"
-  },
-  {
-    "title": "江南大学举行2026年小米特等奖学金答辩会",
-    "description": "江南大学举行2026年小米特等奖学金答辩会",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtd2JqcElIY2F6ZlZ5bWZ0Sm9LSG1KbXdDVnEtSkhPcTdCajFiRlR5TUc4YVNyOFZuVDZTM3UzWmRwTzVIV0U1QkhTeVJqSnZSZXFkSmE1ZGF0UjNXWXc?oc=5",
-    "date": "2026-11-27T06:05:56.000Z",
-    "source": "江南大学新闻网",
-    "image": "",
-    "category": "phone"
-  },
-  {
-    "title": "雷军到访微博总部 来总亲自接待",
-    "description": "雷军到访微博总部 来总亲自接待",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtalpidkFXd2w3Smpmd1liNFptV2FjQTNUa3d0ZnFfUmlvQkJzQmpIblJmUk55MXNYSldrWWZPbzBQdU51MWdxSTVja1pWNlRfSG1YV1k2VWxpdDIwNzc1LU14UmRnMmVDNlhjZk5GZGV4TjBBcVg1QXctU050dw?oc=5",
-    "date": "2026-11-27T06:01:00.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd/sni/296/w1206h1490/20261126/ff5e-f2b3f1751eadeb08a79e9809c10096f3.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "因果链+车端世界模型上车，小米HAD辅驾新版发布：安心感大幅提升",
-    "description": "因果链+车端世界模型上车，小米HAD辅驾新版发布：安心感大幅提升",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTR3QzYllubElYUGR5aUVMMkJjUFpqZS1UbnBxcDRLSnVvV0M5WEVTUjZMWHRZV1NoZ0ZYVGJqVzdXY2hYWHJubkQxbkkxeE4zd1U2alFoUEh4NXZKSE05U1VkSEZ2dks4TVFrRG1NNDg?oc=5",
-    "date": "2026-11-27T05:37:00.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd20261127s/589/w596h793/20261127/d2fe-2c2fdcec6cb7dd5cc3697e9e017c76ea.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "Xiaomi adds 7 phones to EOL list after REDMI Note 12 gets November update",
-    "description": "On November 26, Xiaomi added seven phones to its End of Support (EOS) list, including the Xiaomi 12S, Xiaomi MIX Fold 2 and several REDMI Note 12 models. In an unusual twist, a global Recovery ROM for three REDMI Note 12 variants was also published that day, with the November 2026 security patch. EO",
-    "link": "https://ximitime.com/xiaomi-adds-7-phones-to-eol-list-after-redmi-note-12-gets-november-update-101935/",
-    "date": "2026-11-27T05:31:07.000Z",
-    "source": "XimiTime",
-    "image": "https://ximitime.com/wp-content/uploads/2026/01/Xiaomi-EOL-1024x572.jpg",
-    "category": "software",
-    "updateType": "security",
-    "device": "REDMI Note 12",
-    "isUpdate": true
-  },
-  {
-    "title": "何小鹏携IRON人形机器人现身2026广州车展小米展台与李肖爽互动",
-    "description": "何小鹏携IRON人形机器人现身2026广州车展小米展台与李肖爽互动",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4eUJSRWVoTTBtOFdJd3VmaUpBalhjWFNJMnQzQ2N4Ymtxb0VqdUxSNFljT0ZjZE9WSUEwSUxrVGtsT3Y0eGY2cDRUeTVRMGdGdlRiMGk4a3dVWk0?oc=5",
-    "date": "2026-11-27T05:15:10.000Z",
-    "source": "网通社",
-    "image": "",
-    "category": "iot"
-  },
-  {
-    "title": "何小鹏与机器人IRON到小米展台互动，IRON现场讲解澎程",
-    "description": "何小鹏与机器人IRON到小米展台互动，IRON现场讲解澎程",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXRxSE5MSXV3aE4zZHhWSWJKTHozZDgzQTBEWWg0bnBkREY3XzA0NmZ1MHZ2TUNPbVJheUl2UWtWcjRpSnlmbHBaMzlKek1fUXBEY2RuWUpmbzBoR2VQWlFsdWY5dFNQRW1WZmJUbTQtYXRrdGk0RDQ4S2hiZWN6QkpB?oc=5",
-    "date": "2026-11-27T05:13:39.000Z",
-    "source": "新浪财经",
-    "image": "//n.sinaimg.cn/front20261127ac/533/w480h853/20261127/2914-7ed21f2a1f96cf84ed06504af74982f2.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "雷军抵新浪总部微博CEO王高飞门口迎接|小米科技|新浪总部大厦|屏幕|合影|签名_新浪新闻",
-    "description": "雷军抵新浪总部微博CEO王高飞门口迎接|小米科技|新浪总部大厦|屏幕|合影|签名_新浪新闻",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5YOGIteTMyTzB4UnJnWWJ2Z1lCMkJsOEQ4ZlVlblJkT09Gc2ZTTW9Nd1V4OS1XX1RiLTAtc3ZySEhuSWVNMGtQWG9GNXNDbUVqVk8xMFNpWUtFRmlSUUhud0ltOURSZW1ucTA3a1dCSkw2alFvMDViVXh0TzVfZw?oc=5",
-    "date": "2026-11-27T04:46:51.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd/sni/267/w1600h1067/20261126/98bf-f8bd100f98ac20bba3d882c36ff050cb.jpg",
-    "category": "people"
-  },
-  {
-    "title": "小米 HyperOS 1.20 推送小米HAD 功能|小米|澎程|Xiaomi HyperOS 1.20_新浪新闻",
-    "description": "小米 HyperOS 1.20 推送小米HAD 功能|小米|澎程|Xiaomi HyperOS 1.20_新浪新闻",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95NVM4eWFvWFZGaEQ1d1l5Zy1BNldvQnVDUnlDRHc1dGxTUWRKRTdZTDRWenFhVG1MQ0IyUkxSZUQ5cFFsUXBwNU9UY0duYmVnclRNTFoxbzhqOGNDbk5QcF91Zw?oc=5",
-    "date": "2026-11-27T04:14:00.000Z",
-    "source": "新浪网",
-    "image": "",
-    "category": "software",
-    "updateVersion": "1.20",
-    "osType": "HyperOS",
-    "updateType": "update",
-    "isUpdate": true
-  },
-  {
-    "title": "小米澎程N70爆改滑雪休息室！车内能换衣、喝热饮：吹风机都安排上了",
-    "description": "小米澎程N70爆改滑雪休息室！车内能换衣、喝热饮：吹风机都安排上了",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Pa1ptWWtLbEJ3NFNlQ2N1ajc1SktMdmswZUtJWllXejRvdlJJcVlWdTlzYmNjeFVyZzVLRmphTkg4M0ZwNHZpZmhyTkxwNVFZaXFNdGtfdkU?oc=5",
-    "date": "2026-11-27T04:11:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261127/77ec157a9f6a47279b4d9b40d73c3862.png",
-    "category": "phone"
-  },
-  {
-    "title": "小米启动右舵市场经销商招募，拟入局英国_车市动态",
-    "description": "小米启动右舵市场经销商招募，拟入局英国_车市动态",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKLXdIaktDampfX3ZIbnR0UVRHTjdvZ09XYV9qNHVDYUJVWVNCMjRtVXA5YXFuRldwejZsMTVWalUwNzU4eVNJWlEzQ3NfeGs1VjJBczNHVVpSS0JJS3Z3TDZRdFUzSEQtVnZn?oc=5",
-    "date": "2026-11-27T03:37:04.000Z",
-    "source": "中金在线",
-    "image": "http://images.cnfol.com/wx.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "新款小米SU7 Ultra完成工信部申报，价格可能上调",
-    "description": "新款小米SU7 Ultra完成工信部申报，价格可能上调",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jNUFobDBSU2lGbEJkN2UyTTB4WGNPNGtlbG1rYWVJYW52emx5dFRjQ3J0dlItY0JkRGRqU0xmTVpYT09ibnh5OXBvYy1mdjUyMUFRNXhBZmMydFlGSjItdTZIcm9hZEVJOFE2WXkzQmlEZ0E?oc=5",
-    "date": "2026-11-27T03:35:49.000Z",
-    "source": "中华网财经",
-    "image": "",
-    "category": "auto"
-  },
-  {
-    "title": "小米SU7 Ultra原型车和量产车差在哪？7分04秒破纪录背后3个维度说清+FAQ",
-    "description": "小米SU7 Ultra原型车和量产车差在哪？7分04秒破纪录背后3个维度说清+FAQ",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GRXVxNEU0NzFOcFRhc0NHR05pNWtNZG5RdDRWSFdUTlU4NW5sQmJQSFJBMm0tdVJuTWdvRU5kSkVjdTdPLVl4MmRmaThYVVdqdm55enlEa0ozVzBBWVFPZlc5akNfdjlmM3pYSFpYbWlFTUN6?oc=5",
-    "date": "2026-11-27T03:34:19.000Z",
-    "source": "新浪汽车",
-    "image": "",
-    "category": "auto"
-  },
-  {
-    "title": "XIAOMI-W SkyNomad Series Total Deliveries Exceed 60,000 Units",
-    "description": "XIAOMI-W SkyNomad Series Total Deliveries Exceed 60,000 Units",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbkpnaHJMejhyYjhsbUNtRGRDY2hZcFp3Wmt5VkE3OVctVTVOQ21peTE4RTRNSFh0bmFNNnlSaENtM0ZSX0ZYOWFCNEJPZ1JudTE4Y0NUajNjU1RMc1BNV3A1LW9ZT1F5bzgxYUxyNGZGRzJQZGVaVGVxMXhPcVZoclpSOWpLSl9Fa2VuVHRvNXZBZXJsWE8xZnZWMFRSenhHbG5YamNNWnR2V21VVGZKWkR3MXdtVkk3SkE?oc=5",
-    "date": "2026-11-27T03:29:00.000Z",
-    "source": "TradingView",
-    "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "小米澎程纯电体验好广东地区最青睐",
-    "description": "小米澎程纯电体验好广东地区最青睐",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxQkFTUWxoYnU3TUluSE1Fc1B4QWdVcEFmU0ZtWERaell6WlhDejYxTXIxc2NNNHlyc0txUS1MS1UzLXA4N2lIbHBteFRzUS05Ykx5elNTeU94eWEtN0FUSGUwN09tcWd4OXVPSjVhREZhMXJPRE5OTm9PdUEzV3c?oc=5",
-    "date": "2026-11-27T03:22:47.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd/sni/10/w690h920/20261127/37ce-c569b349202e1f276946da1e7cc71e83.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "特斯拉、小米等年末冲刺！",
-    "description": "特斯拉、小米等年末冲刺！",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NMWwwUFZuek9NZ0xNdlJHT1JBODJEOXZRMDZBRGZxNGFtOF83cTR6Tmd2M0RGMllzN1ZvRnFMdkdZVklfS195ZFNnS1otRjdnbl9XZ0tkVExxTG1yWVdvYW9iTkZOQWhHNXBVMXBzMW9pUQ?oc=5",
-    "date": "2026-11-27T03:06:00.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/spider20261127/533/w1280h853/20261127/09aa-8fdd994a1da73dda0d41963c935ab613.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "小米HAD辅助驾驶最新版本HyperOS 1.20发布，澎程全系车型即日起全量推送",
-    "description": "小米HAD辅助驾驶最新版本HyperOS 1.20发布，澎程全系车型即日起全量推送",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QN3pBZ0ozWWpJLTQ3dU1QUnEtTWIwbUxOcXMzUDZxODFSdHdFdVljejRKejBNczZCanZNTHE4NmEwWm1vdVVvSUYtQlJqVE9McHc?oc=5",
-    "date": "2026-11-27T03:02:51.000Z",
-    "source": "Sohu",
-    "image": "https://q9.itc.cn/q_70/images03/20261127/10619d8c583c4c159212cb9d1af291cd.jpeg",
-    "category": "software",
-    "updateVersion": "1.20",
-    "osType": "HyperOS",
-    "updateType": "update",
-    "isUpdate": true
-  },
-  {
-    "title": "小米HAD辅助驾驶最新版本HyperOS 1.20发布，澎程全系车型即日起全量推送",
-    "description": "小米HAD辅助驾驶最新版本HyperOS 1.20发布，澎程全系车型即日起全量推送",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUxlWWN4ZU5OYUh5WjZMQlUzemVMS1lyc1BNdnlLamNlTHRfeTlBOWdENlpQRm0wTjUzWXdfX2dRTVNwZGwyZVU3dU1ONlVnS0luTkU3WlhvT3M3X0d5NUVDdEJRLWZKM201LXB4ckI4cDFWakdRT3dWWTllMmZTM0hzTzE1UUU2?oc=5",
-    "date": "2026-11-27T03:02:51.000Z",
-    "source": "Sohu",
-    "image": "https://q9.itc.cn/q_70/images03/20261127/10619d8c583c4c159212cb9d1af291cd.jpeg",
-    "category": "software",
-    "updateVersion": "1.20",
-    "osType": "HyperOS",
-    "updateType": "update",
-    "isUpdate": true
-  },
-  {
-    "title": "Next-Generation Xiaomi SU7 Ultra Completes MIIT Filing",
-    "description": "Next-Generation Xiaomi SU7 Ultra Completes MIIT Filing",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTJLaFZXQ0loTjJBMlc5Z3I5Z01zS1F5QWlwNWVpSVduenZ3WmxBQ2RfLVh6WVpna29IMVBzQkNGejZvdDZyYzhBS2l5ODhjb1FGUXFNY1RUVXd1RlRMMmlXR3B1SjNfVnczU0xNbWlGSUtkdHNWMWJ1VFVtdzRzcDg4VC00b3ZvYlZ5TXlCT1h1ZlpXU1ZqZGk1VWw1aTg5N0RJWnM4V3FWOGhiRkw4MFdPUVpvZ0k?oc=5",
-    "date": "2026-11-27T02:55:20.000Z",
-    "source": "Gasgoo",
-    "image": "https://gascloud.gasgoo.com/production/2026/11/7066f76c-5c7e-4a69-9f74-b0d0da33fea4-1795776909.png",
-    "category": "auto"
-  },
-  {
-    "title": "Next-Generation Xiaomi SU7 Ultra Completes MIIT Filing",
-    "description": "Next-Generation Xiaomi SU7 Ultra Completes MIIT Filing",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0VyYkVtT2J1ZWxkOW9NSnk1bHdqc1JjZVNWNHVWdXZqLVV1d3VpeGtnR0hpMUlDZ2Y2QWVfeGlWQ2phSTZVd3AzVlhBY1BHcGtybUdoN1B5VWIwOFh6ejdocDEtN080Sndya2tTbjJFTVVGV04zdmxuMXFIWnJVNUdoaU9IMXg0emswMmxsNmE2X3NUb2JZMEdxOVRTaUNQazBOWmtyb2hrRUREUTNZVDVrVmg?oc=5",
-    "date": "2026-11-27T02:55:20.000Z",
-    "source": "Gasgoo",
-    "image": "https://gascloud.gasgoo.com/production/2026/11/7066f76c-5c7e-4a69-9f74-b0d0da33fea4-1795776909.png",
-    "category": "auto"
-  },
-  {
-    "title": "与小米18同台！小米AI眼镜2代下月发布：新增显示版本",
-    "description": "与小米18同台！小米AI眼镜2代下月发布：新增显示版本",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tOEFrd3hWUllIekVDdEgzVWxRX0o0dmpFNTdlNUNEZURmSkxSV0xYcTFBTnMtbm54S3RveWhPUjZqX1ZKamp3S2ZEVkt6anZFVkJmNWJ0MUU?oc=5",
-    "date": "2026-11-27T02:46:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261127/3882cfa108ae445a99cd2a04d5b006f7.png",
-    "category": "phone"
-  },
-  {
-    "title": "小米汽车2027年登陆欧盟四国",
-    "description": "小米汽车2027年登陆欧盟四国",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nT0prZk1qOWJvT0k2bkxmMjZsaV84dE43Ym40ZjFfWUc3RGxrdWtIN3RWR2NQUEJLai1VQ09UOHJTY2tzenhGd1EzLWJKTWJwTlZVaG41cEJub3BVMnEwdm91anVGOUY4X3J4Z25ycEd6NXhFV2d5Vw?oc=5",
-    "date": "2026-11-27T02:45:59.000Z",
-    "source": "新浪财经",
-    "image": "//n.sinaimg.cn/front20261127ac/224/w1280h544/20261127/3011-fe9ce21814b51051130f93f6cf4b0c5f.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "Xiaomi Announces HyperOS 1.20 HAD Update With a Causal Chain and On-Vehicle World Model",
-    "description": "Xiaomi Announces HyperOS 1.20 HAD Update With a Causal Chain and On-Vehicle World Model",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WZXVLeUJrQUxDQXJnMWpyRWF1N0F2aFRkSmRDSDVHYkNsUzV4cWxUbW83MVl3ZGVja0RzS2pqYkpqVE1TRU5xY3VmZVQtQ2d5dVoxUU5xSWxpNngzaVVQc1owMVgyREg0NzlETlFxZEt5Z09jNlVIZw?oc=5",
-    "date": "2026-11-27T02:44:06.000Z",
-    "source": "Pandaily",
-    "image": "https://cms-image.pandaily.com/1/xiaomi_editorial_6d34f69651.png",
-    "category": "software",
-    "updateVersion": "1.20",
-    "osType": "HyperOS",
-    "updateType": "update",
-    "isUpdate": true
-  },
-  {
-    "title": "【网通社快报】2026年广州国际车展启幕 小米汽车公布澎程系列累计交付超6万台并发布HAD新版本",
-    "description": "【网通社快报】2026年广州国际车展启幕 小米汽车公布澎程系列累计交付超6万台并发布HAD新版本",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMMFlNd0I2QlB0dl9OQkk5QkhoSEc3eWs1TTdyZEJ6RmhyVTVJaVg2V2NFaF9JcU1xTktrRnhxSUZIRURTYUlfNlNiM1g?oc=5",
-    "date": "2026-11-27T02:37:00.000Z",
-    "source": "凤凰网汽车",
-    "image": "https://x0.ifengimg.com/res/2026/4FECDE3796C1BF837F35B32BDCC77DDA32950701_size75_w1024_h683.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "2026年广州国际车展启幕 小米汽车公布澎程系列累计交付超6万台并发布HAD新版本",
-    "description": "2026年广州国际车展启幕 小米汽车公布澎程系列累计交付超6万台并发布HAD新版本",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lYW9mczJzcy11emNqNElMaTVGZjBzMlBVWGlURzVHdXZva2FydUczUVlXczk5VXl1MURjOURxRFN4UDNEZWV0VjQyZUtjSUtnam5SY2RsZk9RR3Ji?oc=5",
-    "date": "2026-11-27T02:37:00.000Z",
-    "source": "网通社",
-    "image": "",
-    "category": "auto"
-  },
-  {
-    "title": "小米HAD最新版本HyperOS 1.20发布 澎程全系推送",
-    "description": "小米HAD最新版本HyperOS 1.20发布 澎程全系推送",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZOVZoeEo3dlczOWVydjhSN0NwU0duNUd1U01CRnFSckpMM1hlUTBtMVhPc1lma3ZlcnlNcDh2Tm8xOWJYT1otY0pxTFo?oc=5",
-    "date": "2026-11-27T02:31:29.000Z",
-    "source": "www.itsdw.cn",
-    "image": "https://www.itsdw.cn/wp-content/uploads/2026/11/20261127023127619956.jpg",
-    "category": "software",
-    "updateVersion": "1.20",
-    "osType": "HyperOS",
-    "updateType": "update",
-    "isUpdate": true
   }
 ]
