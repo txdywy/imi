@@ -1,5 +1,520 @@
 [
   {
+    "title": "小米这次重新定义了智能手表的玩法！Xiaomi Watch 6 评测|小米科技|小米智能|超长续航|米家|生态_手机新浪网",
+    "description": "小米这次重新定义了智能手表的玩法！Xiaomi Watch 6 评测|小米科技|小米智能|超长续航|米家|生态_手机新浪网",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oa2Y1VkkyZHU4RWtwa0pGeFdxMlYzWkcyU1VsMDVrLXc1ZXZRVTRRcW5qUHFiNjlhaGt5dExLT2U3bzJGY3lDSEZYd1VJZ054RE9kVElTeDdWamtFNXBMQUxBMElxOHFjcGh0ZGM3Z2FCdw?oc=5",
+    "date": "2026-12-10T20:37:23.000Z",
+    "source": "新浪财经_金融信息服务商",
+    "image": "",
+    "category": "iot"
+  },
+  {
+    "title": "雷军：来不及赶到小米18发布会现场，将在线观看",
+    "description": "雷军：来不及赶到小米18发布会现场，将在线观看",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNWR5WDFocHBKWEZNelRCOGl3MGxza1BmbVJCck5SNnZUMGx4dnRBb1A2MzI3R3dLeHZTUWl4dDJZdkJiS1ktR2VPMVNJVXhlU3pkRmJwaTZPaVpVS2RQMU5BM2EzNk1YUTJnUm9pRjdiZFZxTEk2djM0SEdKZ0ZjUWVR?oc=5",
+    "date": "2026-12-10T20:01:19.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/sinakd20261210s/126/w870h856/20261210/97c5-ab9481a7a926fa8499527f513b8c87d1.jpg",
+    "category": "people"
+  },
+  {
+    "title": "Xiaomi Launches Watch 6 and AI Glasses in China",
+    "description": "Xiaomi Launches Watch 6 and AI Glasses in China",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXE2c243YmpydUhTak9UdEhLdVc0YXlzckNYMmt5OHQ4VzBiLWRpZzl2SG95RlRRUEdUSFE1cHVBTHNmNE41Q2VhaXN2U3QxU1BKUFo3aFl0MVdKV2FBaThmNEdUenNxQnUxY0NrV3RhUnExcjFYRjlvYzdvakFMSG5R?oc=5",
+    "date": "2026-12-10T19:38:44.000Z",
+    "source": "Gadget Review",
+    "image": "https://www.gadgetreview.com/wp-content/uploads/Xiaomi-Launches-Watch-6-and-AI-Glasses-in-China.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi 18 Brings Pro-Grade Camera Hardware to the Compact Flagship Tier",
+    "description": "Xiaomi 18 Brings Pro-Grade Camera Hardware to the Compact Flagship Tier",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVYyc2FlNHBLeDF3NzZkNEJNYjZwXzhRMlJPLV9jdVZRemJ3ZkJaZXdzMTl3LTZjbnpkZXNJV3NEWUN0VFJLNkVtUUxlWHFoUVlmVE1tU1dRakdrX1VtcmhGNTN5Z1pQUzZpMnV6eXFTV2U3TU5aVWpxb1BGdjV2VS1hOW9qbTIzMjctV0NzeTF4UXMtckZ4X181Ml9OU3YyVkE?oc=5",
+    "date": "2026-12-10T18:48:22.000Z",
+    "source": "Gadget Review",
+    "image": "https://www.gadgetreview.com/wp-content/uploads/Xiaomi-18.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi’s new compact flagship packs two 200MP cameras and a massive battery, and it makes more sense than the Pro",
+    "description": "Xiaomi’s new compact flagship packs two 200MP cameras and a massive battery, and it makes more sense than the Pro",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObXVMRjBaN1Jqam1FVC1LUVNHcW01R1FiZ3lOQTFhcUVPdUdUa0R4dlo1eW10Rzlia043NkJPbnN2cHFvc0Y5Z3JURUZ5ektrcEFLUHhoa0YzMC1tdWNpTnhvVUlSeXVjODZzYTBuRXRxV3BEdjFhNDFnc2lENnVQSmJySFVzXzBINFFkZXpiY2dOQ09PdDhHS0tZc3JKb3p3QzJ0SDlBRFlwRTRMcVNFbWhvVy0wTzRQRkRNdlVXSlVBNWVnYzQyOTNpUmZVQkl0a0RGYU10eW1ORWc?oc=5",
+    "date": "2026-12-10T18:23:56.000Z",
+    "source": "Digital Trends",
+    "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Xiaomi-18-1.jpg?resize=1200%2C630&ssl=1",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi AI Glasses Pro: 2,799 Yuan, 4K Video and Eye Tracking in the Nose Pads",
+    "description": "Xiaomi AI Glasses Pro: 2,799 Yuan, 4K Video and Eye Tracking in the Nose Pads",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEVLYnY2dEJKNHhLbTVEcnZLUzdncUNzQmpiRnVsYWRwQjZnOHFrbE9GTkpZOVpJT3hqNF9jVUNqMUhWTDNXU2tLcHRYYXNYWFo1ZnhjaHRwY2Z4akw1QkRTRHpuQUJOWWpFY3B3cE8yY3hFSU9EV214T2NQa0tjUDI5Q2R3aC1NQkVCZW9ZYndWNkRfaDRn?oc=5",
+    "date": "2026-12-10T18:22:30.000Z",
+    "source": "vr.org",
+    "image": "",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi Watch 6 launches with titanium case, ECG and muscle-gesture controls",
+    "description": "Xiaomi Watch 6 launches with titanium case, ECG and muscle-gesture controls",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjliTzFEMkJ0NVB5ZWEzcWpQek9qR25VTDl5cTQ4T0tWcUNGd0VMXzA1RlZLN3BBYVhtRWs3RzNWUHp0aXROZnRZLWJqc0hnTHBPeXRhdmFGcnNVYmFZeXFDallaUzNLNUxYY1BuZkQzcVNzZUZzY0M3QUxJbkpQaXY2ZUFfQnNEUTV0RmVDbnVMT1paN01YS0ZQSVNlaC1yUXZkWGpveXdPUdIBrwFBVV95cUxNNmtfbkY5ZWlGc3dYQXJXbzQyeVp3a3hXOGoxWE9kV3dla3pTU01TQXZWSlJYbnNJRjIzcHVEYnQ5MlZIWXlxRnhtZFdpbXJyVnpBMWpaRjNRWmpWc3A1RVIzb0RvNTJ5cHFTazloVkZtNHhHQ0Zzcm4wdWV1Yk9QakV6ZmhJQ1dRbW1kNXF1UkxfUTBraXRjZC01MWplUnUzczdfRGdrVDFUVVJ4OHZV?oc=5",
+    "date": "2026-12-10T18:04:49.000Z",
+    "source": "Gagadget.com",
+    "image": "",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi Bought Back 2 Million Type B Shares On Dec 10, HKEX Filing",
+    "description": "Xiaomi Bought Back 2 Million Type B Shares On Dec 10, HKEX Filing",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPb2FfVkVteWJzOVR6Nm1PMC1KTWY0NGQtWi03WHVKb1Y0Sks0RlJ6N29uTVZ1cVVhT1pxVTFiT1pfd2kyY1ZLSWpFakZJRGl0bnBIYzFlTjJLSkszZE9pQ0R1U0ZCMGVmdXZLRFhXRGZMT3JudE95NE52R2w5U1E5T3Q1UTdRVGptOUhYMzdSdGtDWl9FQTg1VjZTZXVXaHlVSEFsTTlUemhFeFRlMDFHZWswdXRpaUMxdWJocURUQU53dllHUjdSTkEtVHNHSmM?oc=5",
+    "date": "2026-12-10T17:39:01.000Z",
+    "source": "TradingView",
+    "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi AI Glasses Pro With 4K Video Recording, Up To 16 Hours Of Battery Life Launched — Check Other Features",
+    "description": "Xiaomi AI Glasses Pro With 4K Video Recording, Up To 16 Hours Of Battery Life Launched — Check Other Features",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbnhqb0pOZzJzMWcwM3RDZFV1ejB1V0VfbnNnLTJldi1CWHF4SlJ4T0lYbGdCRUQ5a3ZKaXF4Y0xoUFVDbW1UU25EZlVpSEpDc09RcF91SWhjSnRCeU1HQ1psNHhnd1JXTGJXUkxCWXo3RmkxaGJUMW5nUUtGYkZxYXlkUUtpYWFQVUxSYXhzdXE1LUg3eHFBNVZOQzRkdlFxQTRsWUJhcUs1aWJjMUplX2M5X3o2Yk5VYUI3OUVKNG4tM19mYmVxa1VJVF9wT04tNWoyYnFGckxQNW85UmdaOENrbzRaWmVw?oc=5",
+    "date": "2026-12-10T17:38:58.000Z",
+    "source": "NDTV Profit",
+    "image": "",
+    "category": "iot"
+  },
+  {
+    "title": "直播用手机拍照录像选小米17 Pro Max值吗？3个维度说清+FAQ",
+    "description": "直播用手机拍照录像选小米17 Pro Max值吗？3个维度说清+FAQ",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaEtKdUd0emdXWWxwUUhtWEFpVlhhZEcybUJ2ZGxHalg3ZjdINFd2TzAyWTBPSTIyU2h6T1V4OXdha3ozcHcwWjJ6WnN2NmhSWUt6MkFvOXlOaEJDX2JvNHEzMHZrNTk3Q1VjUXZ2WENRVjZrYlpYUmxDd0R6b2l3bg?oc=5",
+    "date": "2026-12-10T16:52:44.000Z",
+    "source": "新浪网",
+    "image": "https://n.sinaimg.cn/default/f8781c75/20260807/shouji_012.jpeg",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch - GSMArena.com news",
+    "description": "Xiaomi Watch 6 unveiled with 1,200mAh battery, Xiaomi AI Glasses also launch - GSMArena.com news",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkxWMUhiMEMzV0ZxX2V0eDNlZUx1VnJUZjZIRW9GZmxSbjE0eXFuVTNvZFMwSWxRZUlDMWpiV0NxWWY4NFNfb1U0UVlRODBoNXByWlcwSXRLcnlKU3BfdGdrVG9TR0hIbnZiTkpfS1p6NGNkVzFHR3NJU3hjRkt4NjFBTzhsYVZYeTRHSzZRRzRKbTZFa3NjNUtYZm15dkdaV3ItRHhDODBSX0phckpXM013aXjSAbABQVVfeXFMUFZadFl5V1ZES25RTzVfc1Y2UzFiQ3N6ci1wUm1NQVpfYjBoUzJmOHVoZy1WcFdldXZUbTBfRkhJd3c4X2U5SmF4dWkyV2xzX05pUGkxNjhTV2c3X3dwSEtkNkxVUk9CbnhBdWR4WjBkbFo2elVlLVB0TW5FV0wxTTNueDJkZUhscWtzTWpnV01aa2Q5VWZqamIyWEs5eEpSazdjcURfbVoxcVhzN2Q4SFc?oc=5",
+    "date": "2026-12-10T16:32:02.000Z",
+    "source": "GSMArena.com",
+    "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-watch-6-and-smart-glasses-announcement/-952x498w6/gsmarena_000.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "还是国行版香！小米18国际版电池变了：7250mAh降至6120mAh",
+    "description": "还是国行版香！小米18国际版电池变了：7250mAh降至6120mAh",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Nc01mYVhBeUFDYmR0LUR4cHNoRWxxWUxqTmFyc3hTZVBJZTBRd0hjdXhBNktIVms2SVd5UTdYY0w4d3lwSTU0NzdlbVRjUlNGUk1jVF81NUY?oc=5",
+    "date": "2026-12-10T16:04:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261211/f6cdae9388ee4ac18e182f1f70e23091.png",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi and Samsung Take Turns Launching New AI Glasses; Display Functionality Emerges as Next Competitive Focal Point",
+    "description": "Xiaomi and Samsung Take Turns Launching New AI Glasses; Display Functionality Emerges as Next Competitive Focal Point",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWpqOFNWUTRJX0hSMm1jM2JOR2R0N1VKOUIybWR2UWhpcTdFdDhTZ1ZsY3NVb2J2QkRBYWFZMk1wVWpWRVgzbjd6VTRabVhHSndjdjl1XzRtS3dBVGx2c094RURwd19FRDE5NmlWOS0yQm9WZnluYW5pRW0wS1RCenI2NVhyNElWc1I0elMtUVp1Yy16Wlh6dWlValVSZlRLampJVEJMZUM0Zw?oc=5",
+    "date": "2026-12-10T15:44:55.000Z",
+    "source": "Moomoo",
+    "image": "",
+    "category": "ai"
+  },
+  {
+    "title": "小米总裁卢伟冰：今年是从业以来压力最大的一年，过去一年内存成本暴涨近4倍，行业预测明年手机价格还会持续上涨",
+    "description": "小米总裁卢伟冰：今年是从业以来压力最大的一年，过去一年内存成本暴涨近4倍，行业预测明年手机价格还会持续上涨",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HOXRwNUd1LWJhRlFzTEJ0cV9Vd3R6d3dUSW5EWEJ1STBjQ3Y4YllHdnVkSmItTXBqZW50bzRZcEJvMW5GX01rLUVqeC1RQkJNUkRHdGlaVUZjRnR5aG1QTg?oc=5",
+    "date": "2026-12-10T15:39:49.000Z",
+    "source": "ThePaper.cn",
+    "image": "https://file.thepaper.cn/clt/img/mediaWxSharePic.png",
+    "category": "people"
+  },
+  {
+    "title": "HyperOS 4 review: features and device limits explained",
+    "description": "HyperOS 4 review: features and device limits explained",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVks1REZJSGVocUlxYjFxVjVFcE52OHNaWUpNemp1c004cmN0UTRzbVh2bW9KY04wSWVIcG80MThrZmZrQ1o4d21SNkM5NnhldDJyLWVqVS1Idlp2QjZCLTJtVlFRTU5TRVlJWTFCdkpGbFNIcnVLUXQ5UFczZC11VTNoVGxQMDZF?oc=5",
+    "date": "2026-12-10T15:28:33.000Z",
+    "source": "NeoTeo",
+    "image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fhyperos-4-review-what-changes-and-what-varies-by-device",
+    "category": "software",
+    "updateVersion": "4",
+    "osType": "HyperOS",
+    "updateType": "update",
+    "isUpdate": true
+  },
+  {
+    "title": "The Xiaomi 18 Has All the Important Photo Features of the 18 Pro",
+    "description": "The Xiaomi 18 Has All the Important Photo Features of the 18 Pro",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUNfa1hZblE5djIyZW0wLVIyeUhwTU53dXBwTVhqRno0a21PZV83eE54cXc1SEdNc3pFa3Q4U0lpN0lCU0hYcHp1bFhOclk2cko0Smc1bEpnQnR0b0tiMVFPZ3U2NlpoeXFsamZQQm8tYXRvUU1DQnJZMjJxODZkTnBBN0d1MHpyRExZQ2U0cnYyRS1HLUlpY0xpdTdmc1k?oc=5",
+    "date": "2026-12-10T15:20:41.000Z",
+    "source": "PetaPixel",
+    "image": "https://petapixel.com/assets/uploads/2026/12/xiaomi-18-featured.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "刚刚 | 小米18发布并开售，定价5499起！“雷军来不及赶到发布会现场”上热搜",
+    "description": "刚刚 | 小米18发布并开售，定价5499起！“雷军来不及赶到发布会现场”上热搜",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aclJpZGFyNXdXLWpfWE0yWThBdWVKMlViRFhmVVZGQklRaFN5cy1DUndGYnMtMGwzNVFsc195bGJDc1psdUZRSF9PSXlybEQ5LWxQdzVuRV8yeUt6bnlpTw?oc=5",
+    "date": "2026-12-10T15:20:00.000Z",
+    "source": "ThePaper.cn",
+    "image": "https://file.thepaper.cn/clt/img/mediaWxSharePic.png",
+    "category": "people"
+  },
+  {
+    "title": "2026年最后一款旗舰：小米18迎来标准版史上最大升级",
+    "description": "2026年最后一款旗舰：小米18迎来标准版史上最大升级",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyRno2dFRWaFFGZWxCS1VZVjdWc1NVNk5EaVpMQUNMdC03VUYxRDVqRVlZUFdPaHhid0pURnFVM1M0cUxhQUo3U2U5aGM5R1JRS2hfamROVlN5aEZ6ZHpzMDZXdi1rUQ?oc=5",
+    "date": "2026-12-10T15:16:35.000Z",
+    "source": "东方财富网",
+    "image": "",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi Watch 6 goes official with titanium and a bigger battery - Gadgets & Wearables",
+    "description": "Xiaomi Watch 6 goes official with titanium and a bigger battery Gadgets & Wearables",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVS1MdWdpdFN3bktHckgtN2l3ZktMeUVHY0RncHVjRGF4dDZIQWMyUGNFNnNiUVJfOVdtOFhqcmEwWDF1Qmd5dXVxbzRyWjhBMHEtbGQyNFBSSmoyU2l3eWJ6SXhmN092ejNNSnRoY0JUMFc2elNKRmdvcTU3UUU3aEExbw?oc=5",
+    "date": "2026-12-10T15:11:59.000Z",
+    "source": "Gadgets &amp; Wearables",
+    "image": "https://gadgetsandwearables.com/wp-content/uploads/2026/12/Xiaomi-Watch-6-1.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "4999元杀疯了！小米18首销火爆：销量较上代同期增长100%",
+    "description": "4999元杀疯了！小米18首销火爆：销量较上代同期增长100%",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJV0RWSl84dGViTG9oY3V3MWZid0Rpc1RQbV96dnhDdzdBdk85NGNQLUJVUlpjdThGSVU0VDcyd1MtZ1hqbmRDeUNfZ0RlelBSRDJHTjhIbUM?oc=5",
+    "date": "2026-12-10T15:07:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/5d3da56fb6254f49a86c41388ff71d3e.png",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi's cheap Smart Speaker 2 Pro takes on the Apple HomePod line",
+    "description": "Xiaomi's cheap Smart Speaker 2 Pro takes on the Apple HomePod line",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0ZoU1B2M2ZqVWFId1FSUzlERlR4cmJBSHF3UmdCekdfS3lhUWZiTW9GNUExaTJqQ0RwcUZwYW5lMlg1SGdMM0c0RVFxT0c4THMyVzl6VkFXVWR2MGN0ZDBFMFFTaUhRcFdTQ1BaMHV1OVlKdTlQYTc2bmxaam1ua3dhVVMtYV9NVGk1eDhTa3AzSUxpN0RzQmZvT0p1am5Qb2ZqaTVLWUdGTElMcmFnbw?oc=5",
+    "date": "2026-12-10T14:53:00.000Z",
+    "source": "Notebookcheck",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Xiaomi-Smart-Speaker-2-Pro.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi Tokenized bStocks price today, XIAOMIB to USD chart, marketcap and volume",
+    "description": "Xiaomi Tokenized bStocks price today, XIAOMIB to USD chart, marketcap and volume",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVkpEQUhqX09vYVZpaUVHbjRXd0RGTVQyRWtEUlN4VjcyQUh4RjlpLTY1UUZseHItWHlaWnZQZzU0UXp1MGlkQlBtRWN2SzFOb09PXzB2SUZDMGZEUDVyU3JKNnBUZw?oc=5",
+    "date": "2026-12-10T14:49:48.000Z",
+    "source": "CryptoSlate",
+    "image": "https://cryptoslate.com/wp-content/uploads/2026/08/default-token-cover.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "小米6后继有人了！米粉认定小米18就是新一代钉子户神机",
+    "description": "小米6后继有人了！米粉认定小米18就是新一代钉子户神机",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NMmctVnhYOWstMVFqcUpGVzFfU3V3TEhjWDZhbkhPQXRzTWdMTEg3Vlp3cnNEZWIxU2lMV3ZSNlVHNThFaDN5X00wdEdjQVhHSTBIVzBkQ1M?oc=5",
+    "date": "2026-12-10T14:45:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/827de85d98504ddcb5ec342f0e89683a.png",
+    "category": "iot"
+  },
+  {
+    "title": "小米18标准版发布！卢伟冰：过去一年内存成本暴涨近4倍",
+    "description": "小米18标准版发布！卢伟冰：过去一年内存成本暴涨近4倍",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2ZZWDlxLVN4VW44TndReEhBUnh1T2xrSHhhNEh0Y3dzazViQVQ0eFlXSk5oVWUtNzdreTJCbm94YXNXVF83aFRSdUNPbk5vVEsyQUYtU0p3Nk43RWI5eXF6ZzNNYmFSZ29IREk2RFR1bWJER2gyMDlqbWJUc2xHNVY5NTVPWkZBMzk0aw?oc=5",
+    "date": "2026-12-10T14:17:00.000Z",
+    "source": "Sohu",
+    "image": "https://q4.itc.cn/q_70/images03/20261210/2f6787af153341fca58cf555fa93fcbf.jpeg",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi debuts new AI Glasses Pro with 4K video recording and 16 hours of battery life",
+    "description": "Xiaomi debuts new AI Glasses Pro with 4K video recording and 16 hours of battery life",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLU83SVVaZ0g1U2pPQ0NzSm9TUFJlcVA0R2MxVmxxYWY2YVh3UXIyQUpsVG94Q3pMSXByVE9HNFNXSUxRYmJCWEtBcl8yVXRiTXctLTBIcEY4SHBOTTBNbjdDS3hfSi1PZUV0TENRVEloUjU1VUtTT1VTYThOTUFNT1NUVGlHYXZ5OC1SRU5tVEZPSTRtcENuOXRkSVZGRTNOM1lUNDlUUTJjT0prZEViNEpZV0NkTU1XcDNDR3NLYTNtSEZVajIxR1pB?oc=5",
+    "date": "2026-12-10T14:05:00.000Z",
+    "source": "Notebookcheck",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-pro-4.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
+    "description": "Xiaomi 18 boasts the best of the 18 Pro’s camera",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFRiZE54dlBCYlRMUWdhSGVWTy1SRmk4SEN2cTF3eGM5a0U0WmJGaFVXLUdDRjhlT1ZYUl96d01KSHdmd3hFU1d4NDM1SWpMdl84ZmJjVmpqaGgtcDl1dGZHcUgzTEZIOTdfazdOOFhsYXUzUDNYV1VpeUxjNVdCY1FZZy1QeHM?oc=5",
+    "date": "2026-12-10T13:48:46.000Z",
+    "source": "The Verge",
+    "image": "",
+    "category": "iot"
+  },
+  {
+    "title": "小米18 标准版手机等多款新品发布 小米 “人车家全生态”智能体验持续提升",
+    "description": "小米18 标准版手机等多款新品发布 小米 “人车家全生态”智能体验持续提升",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11X0s5cDd4TGljbmREVk45b25OX1pQRk8zQmotUDR2SU1qMXkyc0lwc08yTjJDemlDcjlobXBrRDBvc1VSc0hWMXZWWG5EUDhtYTE5STdKRGFXaHNXc3ZvYjBSR0s0N0ZWenh2ZmtHMA?oc=5",
+    "date": "2026-12-10T13:48:00.000Z",
+    "source": "证券日报",
+    "image": "",
+    "category": "phone"
+  },
+  {
+    "title": "The Xiaomi 18 is coming for the iPhone 17 and Samsung Galaxy S26",
+    "description": "The Xiaomi 18 is coming for the iPhone 17 and Samsung Galaxy S26",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFRlYU9rb211YW80RGlQZC1sY1BxNHJOMkZVVEhUeDVqNWFtSjR2c3BsejBiVWxnR29RQUtoYlp6SGNGVkxYeTNsVGhfVExTamotZVdnLU9uVDJ1M0dXY1JVaUxtemVNLWRHZE8xTmhmZzh0ZlRyaHlsamNSQ20xbXVOdHR3TDJDZm9WZnFwODAwdS1HQnVEUDFmd0d2VXgxbmc?oc=5",
+    "date": "2026-12-10T13:43:21.000Z",
+    "source": "Tech Advisor",
+    "image": "https://www.techadvisor.com/wp-content/uploads/2026/12/3309530-0-87564900-1796814523-Xiaomi-18-title.jpeg?quality=50&amp;strip=all&amp;w=1024",
+    "category": "auto"
+  },
+  {
+    "title": "Xiaomi Price, XIAOMIB Price, Live Charts, and Marketcap - Coinbase Portugal",
+    "description": "Xiaomi Price, XIAOMIB Price, Live Charts, and Marketcap - Coinbase Portugal",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU29rcUtfakFGZFdJdGhRa181Q3p4S19oSVVGMGFuR0UySExTQVBOYkdycVZPVWZ0U2g5eXRmWG42ZmN4b1Z2cUZ3T0FCSTk1d3ZSOTRNbmFkOHpCdXgzVkI1U181c1FPUDNmdV82MUhqZFIycnVfT1pEYkI5VG4zVEpxRzRrbnhmTXZWV200c2lWS2Fh?oc=5",
+    "date": "2026-12-10T13:30:21.000Z",
+    "source": "Coinbase",
+    "image": "",
+    "category": "phone"
+  },
+  {
+    "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+    "description": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+    "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9RSlA4NTZ3MmQ1dDRhaVItYi0zYVc2elNTLTNrbVdLMTlITkdRbVJtUGRrRlEtRDEzRWJVQTkwYW9Jc2M?oc=5",
+    "date": "2026-12-10T13:27:00.000Z",
+    "source": "爱范儿",
+    "image": "https://s3.ifanr.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-19-06-18.jpg",
+    "category": "phone"
+  },
+  {
+    "title": "MiMo 负责人罗福莉公布团队研究成果：循环语言模型架构“MiMiMo”",
+    "description": "MiMo 负责人罗福莉公布团队研究成果：循环语言模型架构“MiMiMo”",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ncWkzZnFoVlUzbHk5S09OZ0lQLW9VNHVTNkdZWlFyVzJ5TjFmc3JiQjhLaHQyYmpTX3lJeGE3YkN6MnRuUmF2d0h2SQ?oc=5",
+    "date": "2026-12-10T13:26:03.000Z",
+    "source": "OSCHINA",
+    "image": "https://static.oschina.net/new-osc/img/logo_osc.png",
+    "category": "ai"
+  },
+  {
+    "title": "小米18发布，5499元起售",
+    "description": "小米18发布，5499元起售",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMQXBPbi0yU0lLQXAwOUZVSFNEd2JiTkZGNFFCcHZKZWJxcm90RUV1M1FybTZMcUhMdEtzM0VSRXF1UGhQNm1NcFZTS2VUTkFfZVBFNk1Hd0xYdENUekFPMTFNanJrRlA3Z3dsTm1QbzBrZw?oc=5",
+    "date": "2026-12-10T13:18:23.000Z",
+    "source": "新浪财经_金融信息服务商",
+    "image": "https://n.sinaimg.cn/sinakd20261210s/20/w560h260/20261210/d64f-3937728b0c6adab4ad9e6d77eccf4193.jpg",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi 18 launches as compact flagship with two 200 MP Leica cameras",
+    "description": "Xiaomi 18 launches as compact flagship with two 200 MP Leica cameras",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGk2cnpnY1RfRTZYTVU3Qk9sQUgzNVZlZkI3azhrVnBFcXJnRF9iellXZVp1Q0JabzdvVUdLeUdCUHpmX2tnWFptbmtSdTVQMHJMNU9yeEJ2YUttY0h2WVFkWXdFZ0dwNEhyaEZzREFXSE54c0VjMW8zU0ZWWTNQZHM5RzAyTnN5WE1sbjRiOWtjQS1xbUtoOFNDSWdDNDBvX0FDRnZ3VWcydHY3a2wzbjZ0Zw?oc=5",
+    "date": "2026-12-10T13:11:00.000Z",
+    "source": "Notebookcheck",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Xiaomi-1826.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "小米18发布，5499元起售，雷军在小米汽车工厂开会来不及赶到发布会，卢伟冰主持：与行业内Pro Max等机型对比完全是碾压级的",
+    "description": "小米18发布，5499元起售，雷军在小米汽车工厂开会来不及赶到发布会，卢伟冰主持：与行业内Pro Max等机型对比完全是碾压级的",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE41ZkRIV0FRNnNXc1kxNDJkNEFRQUtjVlNhZ1hVMWF2NzBJQ2pLRFg3ZG9veU9GdXF3bC1vUGQwSlI4cVJFYW1qckpkZE9RLTJueWxnUjAyQ1FRcUU?oc=5",
+    "date": "2026-12-10T13:10:13.000Z",
+    "source": "极目新闻",
+    "image": "",
+    "category": "people"
+  },
+  {
+    "title": "4000元或买不到旗舰新机了？小米18首破5000元，雷军回应",
+    "description": "4000元或买不到旗舰新机了？小米18首破5000元，雷军回应",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zVlNCblMwdzV5bVBGdkVVVlhRSnZGM0IybjNFa2JldUZFMEZFRjRGQ09oY2ZZY0RJd1BuTzFQZmwyYkNoR2VlWjBaZmZqQTE2WU5BMzZGS1N4SkF4SWVPdDRQZHJXcGdPSDlCNHhOa21lZ1piaXFF?oc=5",
+    "date": "2026-12-10T13:05:00.000Z",
+    "source": "青岛新闻网",
+    "image": "https://news.qingdaonews.com/images/2026-12/10/d33cf8f1-6b92-45a1-8494-311a3d85d7ed.png",
+    "category": "people"
+  },
+  {
+    "title": "2nm旗舰杀进5000元以内！网友直呼小米18价格杀疯了",
+    "description": "2nm旗舰杀进5000元以内！网友直呼小米18价格杀疯了",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNTzA1b3hpeE1NU0NSOHBwR0VHUzFrU3VVa1dPZ19XcWtPRS10UFQzSDNKNGw4cDdNMTZoS2tRNGcyNHl0c2hlWS1qbVZOWFFqWjlLUGt5WkU?oc=5",
+    "date": "2026-12-10T13:02:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/e64e9746b0b746bea364ebcae25c9763.png",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi 18 Goes Official with Dual 200 MP Cameras, 7,250mAh Battery and Snapdragon 8 Elite Gen 6",
+    "description": "Xiaomi 18 Goes Official with Dual 200 MP Cameras, 7,250mAh Battery and Snapdragon 8 Elite Gen 6",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYndNR1RhNk5PSTRlNFNnaDBjM2dmRUNKQkFuZFJ0RlJiRnkxb0MtTENNMWIydEFDQkZkOEtnRDh0bC1COTg2RnZUdXprT1J5NVA5Z2JsdnVpZHZYR0s3dFowZFJZd3hvZjByTmRrdG05bFRvcGRJaTNhNzBIT1ZJMjY0RQ?oc=5",
+    "date": "2026-12-10T12:51:13.000Z",
+    "source": "Beebom Gadgets",
+    "image": "https://cdn.beebom.com/content/2026/12/xiaomi-18-three-colourways-back-design.jpg",
+    "category": "phone"
+  },
+  {
+    "title": "小米18 标准版正式发布，售价5499元起",
+    "description": "小米18 标准版正式发布，售价5499元起",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jX0xJa01hZ2ZOMEJRNTE2dS02dHFnY3hiRm42SGozZDUtN3hiVDVaVmlpX29ZR01GWXhmLV9tRGhpNUVRa21JVjMyZ2U0NnAtOVBBVnVPUU15NklyZXc?oc=5",
+    "date": "2026-12-10T12:45:57.000Z",
+    "source": "DoNews",
+    "image": "https://www.donews.com/static/image/logo-donews.jpg",
+    "category": "phone"
+  },
+  {
+    "title": "小米智能音箱2 Pro发布：超级小爱灵活控家 599元",
+    "description": "小米智能音箱2 Pro发布：超级小爱灵活控家 599元",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vSmlsa244OS1lYUJvTVlsTTc3MTFUcFU2SGtfNm0xQ0xEclNlVzRWNHhfOUR6ME84dDB6dW5IczV2cnZDampjZmY4aVFWV0JORzRMNWM1VlE?oc=5",
+    "date": "2026-12-10T12:43:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/d090b2df949d4dd9acbe70594830967b.png",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi launched the Xiaomi 18 with amazing display",
+    "description": "Xiaomi has launched the Xiaomi 18 in China, confirming a 6.4-inch LTPO display, Snapdragon 8 Elite Gen 6 chip and two 200MP Leica cameras. Prices start at CNY 5,499, while the 12GB/256GB model drops to CNY 4,999 with China’s national subsidy. Xiaomi 18 price and configurations in China The standard ",
+    "link": "https://ximitimes.com/xiaomi-launched-the-xiaomi-18-with-amazing-display-102201/",
+    "date": "2026-12-10T12:35:35.000Z",
+    "source": "XimiTime",
+    "image": "https://ximitimes.com/wp-content/uploads/2026/12/Xiaomi-18-23-1024x576.jpg",
+    "category": "software",
+    "updateType": "update",
+    "device": "Xiaomi 18",
+    "isUpdate": true
+  },
+  {
+    "title": "小米手表6发布：ECG心电分析+7天超长续航 2499元起",
+    "description": "小米手表6发布：ECG心电分析+7天超长续航 2499元起",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tN2NzdGFWT1N3RFNPZXlTTUUwZ1AtMWZPRTZ5OVEyQWpHMEZfc1hyOHZBZmRrR0JQU01WUExQTEFHd21td3ktcFVpQWRVeUdxQ3ZMSW9TaGk?oc=5",
+    "date": "2026-12-10T12:11:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/018322112fd340059f10fd32f3974faa.png",
+    "category": "phone"
+  },
+  {
+    "title": "499元！小米手环11《原神》定制礼盒发布：魈主题机身、腕带、表盘全定制",
+    "description": "499元！小米手环11《原神》定制礼盒发布：魈主题机身、腕带、表盘全定制",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vNWNUUjlQQkZ6SmJIQzNVb0Qxd01rb2JLbzNzSWwzSXplYlQtT01COGtfNWRDRTBVb21sbkRkMnZXX1BZZU41a2prcF9vZjdKU0pkTjhIdTY?oc=5",
+    "date": "2026-12-10T12:03:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/d181cb00ebef404daefed1a8385678ba.png",
+    "category": "iot"
+  },
+  {
+    "title": "小米增程SUV双车“降价”上市、四分钟锁单破万辆 雷军：五周内即可交付",
+    "description": "小米增程SUV双车“降价”上市、四分钟锁单破万辆 雷军：五周内即可交付",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HZjJJZWFUd3N3U05URkpCVzhaNldtelRLWFRlUmRWa1dXck1ZMDg4YzFSQTdIODBKMnNkUVZXTUJ2UFBVMFNqRg?oc=5",
+    "date": "2026-12-10T12:02:32.000Z",
+    "source": "财联社",
+    "image": "",
+    "category": "people"
+  },
+  {
+    "title": "20:00:14【小米18发布 搭载骁龙8E 6芯片 定价5499元起】",
+    "description": "20:00:14【小米18发布 搭载骁龙8E 6芯片 定价5499元起】",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZUFFEaldMLVZfQUgzTzZoQ0I2MTJqSVBDQWZvX19wb3Yya0YtUTlpWEtuOE5OdDY0eWlQbFp6anl3OENiMjBHag?oc=5",
+    "date": "2026-12-10T12:01:31.000Z",
+    "source": "财联社",
+    "image": "",
+    "category": "phone"
+  },
+  {
+    "title": "小米AI眼镜Pro发布：眼动追踪+虹膜支付 2799元起",
+    "description": "小米AI眼镜Pro发布：眼动追踪+虹膜支付 2799元起",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LRnUxaS0zaVc1dnE5b3NVNzlJdjFGN2toYWlScUFFYm04TUEwR1cwZ3BIeHVvbDI2eDNxZ0czWGFkcUFfaUUzWFYzVzBzNUdqb05YWXFPNUM?oc=5",
+    "date": "2026-12-10T12:01:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/6acfe5643a124044a64ca8c4749b50a0.png",
+    "category": "phone"
+  },
+  {
+    "title": "小米汽车密集吸纳特斯拉核心高管",
+    "description": "小米汽车密集吸纳特斯拉核心高管",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11ZUNJaE91ZzllT1FyQmVkTUlKY1ZTSEhNVDJhSGNrNkQ2MTFYNkVnQXAtTWhzZnNHb2NidUNrMW8zdEhuQ0cxbF9iMnk2cXhkcWlhSDZXNFRQNk5LM0lEVld6OW54T1RyZ3BwZEJvei0zclFIdzR4TjFoS3VQdw?oc=5",
+    "date": "2026-12-10T11:50:30.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/sinakd/sni/500/w756h1344/20261209/a7af-78dfe9a3633aa79e54f70618b9ef3e64.jpg",
+    "category": "auto"
+  },
+  {
+    "title": "5499元起！小米18发布：标准版唯一2nm旗舰芯、首搭徕卡2亿潜望长焦",
+    "description": "5499元起！小米18发布：标准版唯一2nm旗舰芯、首搭徕卡2亿潜望长焦",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XWWVZd2JSZnNoeWdjd3RiRXhRdGVyNEZaSVZvaGczampJcE9Qdmc4TGVJMEVsUnpzdmozN0NXQ3hkU1BkZmJqVHdHUTVEa1IzSnBHSWk2ZEY?oc=5",
+    "date": "2026-12-10T11:48:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/fcd7ef769f71428499839e989b3aef2c.png",
+    "category": "iot"
+  },
+  {
+    "title": "小米汽车两项技术获 2026 质量奖",
+    "description": "小米汽车两项技术获 2026 质量奖",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBOMzJybm5DSEFxZmdnZjhYN2pqVy1NZlEtSXJhWm9JcWFSU2drTjlzcF9aSG94bWZNVDl6ZmpId21JS2dwcFJvWnZjM3U?oc=5",
+    "date": "2026-12-10T10:57:28.000Z",
+    "source": "凤凰网",
+    "image": "https://x0.ifengimg.com/res/2026/2C1A302FD543C87FCB7C0B65C36D8E0EC8FD81DD_size154_w1200_h799.jpg",
+    "category": "auto"
+  },
+  {
+    "title": "赶不上小米18发布会了！雷军：正在汽车工厂开会 只能在线观看",
+    "description": "赶不上小米18发布会了！雷军：正在汽车工厂开会 只能在线观看",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tSmkzVUVCT2xQMjZYQjlTS19mOGMyNEFGc3JXbWRMZG95bTdGeVV5TnExWUZ2OWozdi1VS21SLXZkbjYyU1hfMV9VR2I3aEZkVEQydkFWUjA?oc=5",
+    "date": "2026-12-10T09:47:00.000Z",
+    "source": "驱动之家",
+    "image": "https://img1.mydrivers.com/img/20261210/c30f07f1e068449fb221e57bd48b2725.png",
+    "category": "people"
+  },
+  {
+    "title": "Sensirion Supplies CO₂ Sensor for Xiaomi Smart Thermo-Hygrometer",
+    "description": "Sensirion Supplies CO₂ Sensor for Xiaomi Smart Thermo-Hygrometer",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0cEF1SUt4dWlGa0Jmc1E2X29BZE41amdwM0QybTJNT3BiV0hBUFQwWnZUekhhMGVlTThCZzBsMm5rc2dpYV9LTzBJZEVwUC05LVZ3a2ZWc2pnT0ZEZHp6X3dfdHhja1U?oc=5",
+    "date": "2026-12-10T09:36:49.000Z",
+    "source": "THE ELEC, Korea Electronics Industry Media",
+    "image": "https://cdn.thelec.net/news/photo/202612/16358_16732_384.png",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi 18: A global version is on the way, but with a major downgrade",
+    "description": "Xiaomi 18: A global version is on the way, but with a major downgrade",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ1V5OFFBZWUtWTN3M3ZUbGpwMTF0ZFlucWFIck9NemVvVVVyLUdIYkRXMWM0REN4d3YyZkZfUWhYVlJpVHBuWlNXQkVYV3l6S1ZPTnJ3TkFGZjgyejg4OENzT1djazJJcUFrR0JkcnBfdjZTclo4R2hqOEs0ZVRJUFowVy1BY1FwRDdpS1RsT1JRM0I4eUNhTEpfTmtBck5KS1V6R0NRcDhfVEVVX0o4QklR?oc=5",
+    "date": "2026-12-10T09:21:00.000Z",
+    "source": "Notebookcheck",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Xiaomi-18-Erste-Hinweise-auf-globale-Version-leider-mit-Downgrade.jpg",
+    "category": "phone"
+  },
+  {
+    "title": "Xiaomi HyperOS 4 December 2026 update released",
+    "description": "Xiaomi’s HyperOS 4 System Launcher has a new December 2026 build, extracted from stable HyperOS 4 software. Its brief changelog lists improved stability, and the package is also reported to work on some HyperOS 3.1 versions. HyperOS 4 System Launcher RELEASE-8.01.03.343 December 2026 update The full",
+    "link": "https://ximitimes.com/xiaomi-hyperos-4-december-2026-update-released-102168/",
+    "date": "2026-12-10T09:16:17.000Z",
+    "source": "XimiTime",
+    "image": "https://ximitimes.com/wp-content/uploads/2025/12/HyperOS-3-launcher-1024x572.jpg",
+    "category": "software",
+    "updateVersion": "4",
+    "osType": "HyperOS",
+    "updateType": "stable",
+    "isUpdate": true
+  },
+  {
+    "title": "Xiaomi 18 vs. Xiaomi 18 Pro (Max): All the Leica camera differences at a glance",
+    "description": "Xiaomi 18 vs. Xiaomi 18 Pro (Max): All the Leica camera differences at a glance",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzlHbTBxbjBISklmOEpJdTVlN0dhd0RsMXlrdk02SnNyRFBSTWdFeXNCR0xJenRJcW5XNnZ6YmZLdFB4MVFLVG11QVJyQ3AzTFFhbmlkNW9ESlI2RU5JeGlYeDNWVmk2US1XM21EckZTOGpGTjFOZFFMZFNqWlZsazhDQ2dXSnpRR0FUa25tZW5LbHgycG1UeGdCb2dxMnpuYU5ja3AtTUpYVnNvRUFLMERPTzNBWkZ1TERPcg?oc=5",
+    "date": "2026-12-10T09:16:00.000Z",
+    "source": "Notebookcheck",
+    "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Xiaomi-18-vs-Xiaomi-18-Pro-Max-Alle-Leica-Kamera-Unterschiede-auf-einen-Blick.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "雷军晒小米18徕卡2亿潜望长焦，对比15和14机型",
+    "description": "雷军晒小米18徕卡2亿潜望长焦，对比15和14机型",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWt1SjMzaTFLMW4zemMzZzN5N3VIcnZjb0JyQkMwNWhSOUdRVVhkbDNJbHpYWGxxbHRCd3RWNTN6b0dmRXJoYV9XQWFlbFFiRFdVc3l6ZWV2aEpSVlF5bkJIaUFzaTZNOVBnZ3NuaXE2R0M1MV9RcEcwZnJOOG55WA?oc=5",
+    "date": "2026-12-10T08:51:29.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/sinakd/sni/0/w942h1458/20261209/997a-ce712936825ad41e95827f5d00f67d8a.jpg",
+    "category": "people"
+  },
+  {
+    "title": "原特斯拉高管孔艳双入职小米，小米员工：区域经理中相当比例的人员都有特斯拉背景",
+    "description": "原特斯拉高管孔艳双入职小米，小米员工：区域经理中相当比例的人员都有特斯拉背景",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yaVdpNHRnQktQQ0xWbUNEOWNqTkhxNTV4Y3l5MkJIQ2pwOWtvd2xhNE15eEpvSUVnNXZYTFdETy1kcEhOUnF5d0NfV2ZuOC1mZVoybnJrbWF1VXByUlRpVEo2Zlh1VzZLZmxtdG1oTkM4TFVDVGkwamlNVk1vVU0?oc=5",
+    "date": "2026-12-10T08:50:07.000Z",
+    "source": "新浪网",
+    "image": "http://n.sinaimg.cn/front20261209ac/226/w1280h546/20261209/16d4-0b2d7a71a07e4df0284062da4016f897.jpg",
+    "category": "iot"
+  },
+  {
+    "title": "Xiaomi 18 could get a smaller battery outside China - GSMArena.com news",
+    "description": "Xiaomi 18 could get a smaller battery outside China - GSMArena.com news",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTmxrc0FoNW83aDRKNmswWENKTmtTYW9nUHdnYVBGTXpOYloyRnpVOFFRUENsLW9fS3hhTThsUklITk9iNC0wQVV1bm53ZGV2OGJBbm04WFZieTdfdUN0dENBZ3N0eUFWSE1TTE8xTW13SUNfV3JiOHpmeXUxcGZtazdqYnp0NVo0YnctcW5zb2U1T3JNUkHSAZIBQVVfeXFMTV9uUWlMTUdQTU1Rb1BPSlFoeHBGX1R4eGRpdHhuRnZ6c1JhZ1Z6LWhlRzlUbl9fTldxREY0R09DaFFFdlM5Rlk4SHlnRkU2T3lqU0hHWWY1akZ6UHdpbE5TR0tudXpqZml3MXo1TS1ud0NSLUJmWGVmand4dUpVTXZSYnM4UWFIRUhfUXVIRzQ3R3c?oc=5",
+    "date": "2026-12-10T06:05:02.000Z",
+    "source": "GSMArena.com",
+    "image": "https://fdn.gsmarena.com/imgroot/news/26/12/xiaomi-18-global-battery-leak/-952x498w6/gsmarena_00.jpg",
+    "category": "iot"
+  },
+  {
     "title": "周末带娃出门，40万选蔚来ES8还是小米YU7？",
     "description": "周末带娃出门，40万选蔚来ES8还是小米YU7？",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhcUFyODVaN3lXUlVoSUZBU2FDSkM3UXFIbWFJTTFuNVlOTmw2am45MFVOTG4tQ1Y0NVVlcldoT1RIczJXYUJGckVzcU1HUVhRMzlUaVBHNkcyN29kZVJEeV9qOW1rN2IwUEdR?oc=5",
@@ -207,15 +722,6 @@
     "category": "phone"
   },
   {
-    "title": "Xiaomi Wants Its New SU7 Ultra To Set An Even Faster Nürburgring Lap Time",
-    "description": "Xiaomi Wants Its New SU7 Ultra To Set An Even Faster Nürburgring Lap Time",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RR291Z3N5YjlWb3FhU0RUWlUyZ2lhdzBDMWlZOG5ZeWtsb1FseUJ5MDJKNTdIMUs4c3J6MVZCclkxMjQyc0dWU1A0emYxT1JDNS1rckItUDhYR01PbmNMbkRwRy1hNld1UFpFdVN5Sko5UQ?oc=5",
-    "date": "2026-12-09T23:59:55.000Z",
-    "source": "Motor1.com",
-    "image": "https://cdn.motor1.com/images/mgl/g42X8o/s1/2027-xiaomi-su7-ultra-patent-filing-image.jpg",
-    "category": "auto"
-  },
-  {
     "title": "年度大作压轴登场！小米18今日发布 价格成最大悬念：4999元起做不到",
     "description": "年度大作压轴登场！小米18今日发布 价格成最大悬念：4999元起做不到",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNZ09Nb3dNVnlUUkpyZVE3TnNsV040UkhoQ0t1RzhscGxtWTRqRXBmQ2VxaDN6aFFKZ0h6dWFCMVFtblZlZUpNSGRDcGE0aTJOODhkTGQ0UWY?oc=5",
@@ -380,6 +886,15 @@
     "source": "新浪网",
     "image": "",
     "category": "iot"
+  },
+  {
+    "title": "Xiaomi Wants Its New SU7 Ultra To Set An Even Faster Nürburgring Lap Time",
+    "description": "Xiaomi Wants Its New SU7 Ultra To Set An Even Faster Nürburgring Lap Time",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RR291Z3N5YjlWb3FhU0RUWlUyZ2lhdzBDMWlZOG5ZeWtsb1FseUJ5MDJKNTdIMUs4c3J6MVZCclkxMjQyc0dWU1A0emYxT1JDNS1rckItUDhYR01PbmNMbkRwRy1hNld1UFpFdVN5Sko5UQ?oc=5",
+    "date": "2026-12-09T13:00:00.000Z",
+    "source": "Motor1.com",
+    "image": "https://cdn.motor1.com/images/mgl/g42X8o/s1/2027-xiaomi-su7-ultra-patent-filing-image.jpg",
+    "category": "auto"
   },
   {
     "title": "Gasgoo Daily: Xiaomi N90 Tops Nov. EREV Sales; WeRide Launches GENESIS 2.0; Unity China, Geely Open Cockpit Center",
@@ -802,15 +1317,6 @@
     "source": "新浪网",
     "image": "http://n.sinaimg.cn/sinakd20115/200/w640h360/20261207/4f14-447e7cfcb7177f2d6b2c144f9d632eee.jpg",
     "category": "auto"
-  },
-  {
-    "title": "小米增程SUV双车“降价”上市、四分钟锁单破万辆 雷军：五周内即可交付",
-    "description": "小米增程SUV双车“降价”上市、四分钟锁单破万辆 雷军：五周内即可交付",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HZjJJZWFUd3N3U05URkpCVzhaNldtelRLWFRlUmRWa1dXck1ZMDg4YzFSQTdIODBKMnNkUVZXTUJ2UFBVMFNqRg?oc=5",
-    "date": "2026-12-08T08:00:00.000Z",
-    "source": "财联社",
-    "image": "",
-    "category": "people"
   },
   {
     "title": "Phone buyers may face higher prices as memory costs continue to climb",
@@ -4125,519 +4631,5 @@
     "source": "凤凰网汽车",
     "image": "https://x0.ifengimg.com/res/2026/A03A0999842F5BF5B6F3003B1C3845BFAB28E292_size320_w643_h779.png",
     "category": "auto"
-  },
-  {
-    "title": "雷军靠造车等1年进账千亿！2026中国企业500强 小米已超越宁德、海尔",
-    "description": "雷军靠造车等1年进账千亿！2026中国企业500强 小米已超越宁德、海尔",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBic3daemdydS11d3pkbFljaFhmYnhjaUFoQmo3Y2NpUGJBaDNibG5iWU9Sa1JzY3ctLW5HS1NmYWRLM3U4Q3MyRFBnbmtObkVudVAzM0tPakU?oc=5",
-    "date": "2026-12-01T03:19:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261201/bea62b0a037d46bca41e07257adb937c.png",
-    "category": "people"
-  },
-  {
-    "title": "小米SU7、YU7、澎程N70指定版本现车上线分期5年前2年0息金融方案",
-    "description": "小米SU7、YU7、澎程N70指定版本现车上线分期5年前2年0息金融方案",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44cFktTm9CaklxMUJmd3VSUjFMWDhodlpxdERwRkZROXFqVVUtVnV6Tm56LTFfSE8wSWx2YmVmMGViZWsycmsyZHNZR1FtUkJTVVpBa1U4c2lwcHc?oc=5",
-    "date": "2026-12-01T03:03:08.000Z",
-    "source": "网通社",
-    "image": "",
-    "category": "auto"
-  },
-  {
-    "title": "雷军公布小米研发数据，前9个月投入274亿元",
-    "description": "雷军公布小米研发数据，前9个月投入274亿元",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIYlA0X1hvLUVxS0J4MzQyQTVrTHNUbGIzY29GYm5sZkQxSnp2cUp1dFhoSXpKTzk3WHVORVBJaFpCOWhhbmpxYmZzMGo0Mlh2c3pOYV9CQU05WjNHX0lqTkhIblB6RHZTRGlBbzBmSWVJenBvdklNb1VWbXl4dw?oc=5",
-    "date": "2026-12-01T02:59:39.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd/sni/10/w690h920/20261130/5909-052829bf08db5dbb2858be546a540ed9.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "小米(01810.HK)汽车连续两月交付破5万，估值重塑可期？",
-    "description": "小米(01810.HK)汽车连续两月交付破5万，估值重塑可期？",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41THNiU1N3R0FEUWFDTTNUVmJkanZ0ZWxwME5XSHJVajR0aDF4RVh3NVFSUEFXRjJiNzdLdUFEOWdyMmJQWlNMV0Rham40MVNXN3BXMkpROFRFTHZ3VlhfNE9JUGhPTEhpX2h5SER3?oc=5",
-    "date": "2026-12-01T02:58:24.000Z",
-    "source": "新浪财经_金融信息服务商",
-    "image": "https://k.sinaimg.cn/n/sinakd20111/398/w1278h720/20261201/6cc0-36289c58bfa5ffd70ba0c64fc8f0fc0c.jpg/w700d1q75cms.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "Who Is Buying Xiaomi SkyNomad? Official Data Reveals the Answer",
-    "description": "Who Is Buying Xiaomi SkyNomad? Official Data Reveals the Answer",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVFFXT2Q1NGlmR3BFRElBN0FKajhaRzRCSEQwaUg2cmZPYXFlaldJWl9SNU5rSzFyVjliTkE1anlNeEtTTmVqYXMzYVdiM2pGVHc5TTluSmU2U215Tl9KMFN5Q1oxUzFRNlM5YnhXVWFYMm5rZkNGcW50eGVWeVhSRFY5dXFIUTdJcHN1eXhoTWNCZ3RLbFRhQ21NY3VZT0U5dkFTMGFzQ3VHM2JVOVlMSjNzWnFQeWtDWnk0REozVHJEZw?oc=5",
-    "date": "2026-12-01T02:55:58.000Z",
-    "source": "Gasgoo",
-    "image": "https://imagecn.gasgoo.com/moblogo/News/UEditor/image/20261127/6393140115199602006886785.png",
-    "category": "phone"
-  },
-  {
-    "title": "小米汽车公布YU7车系12月购车权益及YU7 GT调价安排",
-    "description": "小米汽车公布YU7车系12月购车权益及YU7 GT调价安排",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81eHRzV1c0dXN2aFNuRDR0eGVEN3lXNWo1Ylc3VUxsLTdsZDMyMkNnSEE5cjFZREsxYlh0amtnWnVISTltWDJpRnVaSTI4V0o2RU42YnBHWWhEZW8?oc=5",
-    "date": "2026-12-01T02:42:09.000Z",
-    "source": "网通社",
-    "image": "",
-    "category": "auto"
-  },
-  {
-    "title": "小米汽车12月购车权益大升级：全新分期方案 月供仅1333元起",
-    "description": "小米汽车12月购车权益大升级：全新分期方案 月供仅1333元起",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45Qi1LOWFhbGFlN0toTEhZemx3b0NwMXd4eFh3MTlKUUpCb0pfaGZYMTRDbUdacUpIV0pEVEVpRFV1WVlhSnc2TE12MlpWaTVGWXlNLVIzdmQ?oc=5",
-    "date": "2026-12-01T02:42:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261201/6a5daae7cbea4a11839432eb117a7bd9.png",
-    "category": "auto"
-  },
-  {
-    "title": "再过1月就要多掏2万！小米YU7 GT价格将上调至40.99万",
-    "description": "再过1月就要多掏2万！小米YU7 GT价格将上调至40.99万",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuUWhwTDlpTEtBcEUteW1hcTVuTUV4VDVKbG9qNWliX19zS1RzaDJYV2I1U3ZpckpQTy1LdGdLM0ZrU05MNVNwS0RLX2ZIUUVXcmo4MG1fZms?oc=5",
-    "date": "2026-12-01T02:42:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261201/4c5d11a78d774bcba43e02785a5eaceb.png",
-    "category": "auto"
-  },
-  {
-    "title": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-    "description": "Xiaomi to raise YU7 GT price on January 1 in rare move against market trend",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3MC1mX1ZJclByRXllU21nN19NbWZFMFlkMER0bG5FMzhUaEtObzNQdlVoc3ZYYlM4el9SS1VtdDZ0QzdoTzJlSWN4RTc3SFpsZlBndzlYX1RSVllXdHZFaGg2TWVFSnd4U0djMnpIRFJ4NVdSamRWclFBdDU?oc=5",
-    "date": "2026-12-01T02:33:00.000Z",
-    "source": "CnEVPost",
-    "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120102300041.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "雷军回应小米加大研发投入 前9个月累计274亿",
-    "description": "雷军回应小米加大研发投入 前9个月累计274亿",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBnZTlVcnZtN3MwalhPZnNzY1Z2dUpscFB6V21tS3lnclBUNVhOT0hobjh5M3Q5YWp2U3JpV003ejh6NkJ2Rk5ndXFZSGpnNVh1S05vQ1dsZ0E3T1k5WXFRbkIyVlZKS0w4SEkweFdWbU5DLTFoNkt4TS03X0pwdw?oc=5",
-    "date": "2026-12-01T02:25:34.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd/sni/711/w929h582/20261130/61a8-fa9ff61713756036a66b286131aba87c.jpg",
-    "category": "people"
-  },
-  {
-    "title": "雷军称小米第三季度研发投入92亿元，前9个月累计274亿元",
-    "description": "雷军称小米第三季度研发投入92亿元，前9个月累计274亿元",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wRzRrVW91WW9DaF9kei1NV3g4djN5eGcyRW1uTXdxSGxkVnd5bkxEOXZlb2pNLXdDMGRndTVneFlUc2lURTd6MHpuWUF2clNfcFB1Y21lR3Zmdm91b0FsaHJIQ3BHejBwRElxMWg2N2pvejRxbC01VTlNa1F4QQ?oc=5",
-    "date": "2026-12-01T02:03:30.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd/sni/309/w798h1111/20261130/20b5-1dd460c6bbfc925b4cdb72f140a540b8.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "Smartphone makers cut 2027 shipment targets as memory tightens",
-    "description": "Smartphone makers cut 2027 shipment targets as memory tightens",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SemFPR2l5TzFlNEoxV3FOcU0zYzZnV0NHS3djXzdKTHkwRFRQbXNsZklxUDRQaEhoaGdhYzBkX19NX3did09TeU9QdjU4dnFqbmI1N0dITQ?oc=5",
-    "date": "2026-12-01T02:03:20.000Z",
-    "source": "The Korea Herald",
-    "image": "https://wimg.heraldcorp.com/news/cms/2026/12/01/news-p.v1.20261130.f2e6df4ef699459c8f09f337d7384cb5_P1.png",
-    "category": "phone"
-  },
-  {
-    "title": "雷军：小米今年第三季度研发投入92亿元",
-    "description": "雷军：小米今年第三季度研发投入92亿元",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY016S1p1X2Z3aV96bVNZdVR0YVYtZmpmUnh2c3lBdFozNXQycEZRZnY1dUZPaUE2MEljV2NkSUFBem0yY1hyclpRWmU1UldyTXhDcFlOQl9fMV8wUUNBVXNpMEFLZ1dKTGVwcWF6RnFlUVVZUUdfMzdsSHZkWGtpVDFMeXNleHlZUXB2VA?oc=5",
-    "date": "2026-12-01T01:41:00.000Z",
-    "source": "Sohu",
-    "image": "https://q6.itc.cn/q_70/images03/20261201/eb1b98a41b6648d98314c76de297ef46.jpeg",
-    "category": "people"
-  },
-  {
-    "title": "【网通社快报】小米YU7新增靛石绿车漆12月上线，2026年11月交付量超50000台",
-    "description": "【网通社快报】小米YU7新增靛石绿车漆12月上线，2026年11月交付量超50000台",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkVllZRGdLWDA3MFNIaFFyUHdUWVdSZFZMUjBDQnVaOFdRNWdqbVp1c1RhNlNENXVQdkJpaUZUNXAwUjNRSkZoLXpJTno?oc=5",
-    "date": "2026-12-01T01:21:07.000Z",
-    "source": "凤凰网",
-    "image": "https://x0.ifengimg.com/res/2026/AFE3F9F38739135EAD527BBFCD0E92F7A0E7BBB3_size111_w1365_h910.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "小米YU7新增靛石绿车漆12月上线，2026年11月交付量超50000台",
-    "description": "小米YU7新增靛石绿车漆12月上线，2026年11月交付量超50000台",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5POUtsblZYNkdWaW9VN2lXR3ZGczJsTVdIMTgxWjNXMHFoNWRQV2pNejcyWElxS0F3Nlo4V2Z4YWRhdmZvSi1kaEJwb29TUlo0SUpvUGcwbEcxMkk?oc=5",
-    "date": "2026-12-01T01:21:07.000Z",
-    "source": "网通社",
-    "image": "",
-    "category": "auto"
-  },
-  {
-    "title": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-    "description": "Xiaomi Auto deliveries remain above 50,000 in November as EREVs support growth",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1MeFhVXzBkUFNMOE56cFl4STA2ZnNNU3F5Z1E5RjlZU1g1bTg2dWVJakNhS3dNbUN5YldBX1h6NjdHUkwtd29nUllyTGZkOG1BZW5zV3lFYVpxOXhnck1FR0JJNWo3d1I3NjdFcDdXdFpSUQ?oc=5",
-    "date": "2026-12-01T01:21:00.000Z",
-    "source": "CnEVPost",
-    "image": "",
-    "category": "auto"
-  },
-  {
-    "title": "主流新能源品牌NPS第1！小米汽车11月交付超5万台",
-    "description": "主流新能源品牌NPS第1！小米汽车11月交付超5万台",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96RXoxWjFFS2VYLTkxS0JvOXFVM29lc2JyQWFnOTdKS0JISFdSaTBETThQVjFpQkp0M29seEZnNlIwREh6TEhDc0dwYWduajVMSUR2dWNLc18?oc=5",
-    "date": "2026-12-01T01:17:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261201/4c03b865925f418591e9b81abd13cf87.png",
-    "category": "auto"
-  },
-  {
-    "title": "雷军回应小米汽车2026年11月交付超5万台",
-    "description": "雷军回应小米汽车2026年11月交付超5万台",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GUk1fY193SnlyZHh4UWNoZzNmSXVram40eFJjVTgwck5ycTh0Sm1yRUwwMHNKbzNRSWxqdFphYzVqQ1JYVktYR0sxcHY1Y3R5eFNaRnFWbnM1R2o3b3NfSXVQTlJZX0JDeFBrSU1hS18?oc=5",
-    "date": "2026-12-01T01:12:05.000Z",
-    "source": "新浪网",
-    "image": "https://k.sinaimg.cn/n/sinakd/sni/6/w471h335/20261201/eabe-9c61b82b75a5625febce9885ae088867.jpg/w700d1q75cms.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "小米史上最高端旗舰！小米18 Fold全版本涨价1000元：11999元起",
-    "description": "小米史上最高端旗舰！小米18 Fold全版本涨价1000元：11999元起",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXT0Qwak5OUGd3QzlOcHJ0OHdNczlPMU1KVjNoemVGR2poMDQxRmFSSk0tTk9adElob1FrZHRmRXNTVlJNTHZDTmlqeTVDcmNDNGxWQlJVMmk?oc=5",
-    "date": "2026-12-01T00:50:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261201/63430909bd834f5a9520a8cf0e3d1b55.png",
-    "category": "iot"
-  },
-  {
-    "title": "December 2026: Top smartphones launching this month",
-    "description": "December 2026: Top smartphones launching this month",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY2I1VXFhZFhvZTlVd3hTZTlYQklQMl9oWnNmSV9PZ3hqRUh3cUNmdW9QX2liMjRsLU9XaEVnYTZ0djk3VVp4ek1QUWNZakJhZFpFTnNzLVBSTTk5bmQ4Zl9kWmxXbWVHQzc3WXhnc0xJaDdfQXZfbzl4NGJ2c2ZlZHV2NXdwRmVCQVBmQnhqX0V6YV8wWGo5amlaVjZUTmc?oc=5",
-    "date": "2026-12-01T00:31:00.000Z",
-    "source": "Deccan Herald",
-    "image": "https://media.assettype.com/deccanherald%2F2026-11-30%2F87tznb9r%2FMotorola-Signature-27.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop",
-    "category": "phone"
-  },
-  {
-    "title": "手机和平板无缝切换推荐哪款？华为小米苹果三星4品牌横评+FAQ",
-    "description": "手机和平板无缝切换推荐哪款？华为小米苹果三星4品牌横评+FAQ",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FM0pxUDItdkxZeXg2eWFzbEpWa2tGRHlTdUFnM2hLazVqTjY3dFFTMkFUTkJEWWRNOGhjSDNlUXRnMDBSbzFCZ3dmcXBqbTlLblNEWmIyM1Y2LVEtUmNHczRkNzBCbXBtMlNqOHlLUEVIZw?oc=5",
-    "date": "2026-11-30T22:26:42.000Z",
-    "source": "手机新浪网",
-    "image": "https://n.sinaimg.cn/default/f8781c75/20260807/shouji_005.jpeg",
-    "category": "phone"
-  },
-  {
-    "title": "REDMI 2nm flagship leak points to a 2K 185Hz screen",
-    "description": "A new leak describes a REDMI flagship with a 2K display running at up to 185Hz. The phone’s name and launch timing are unknown, and REDMI hasn’t confirmed the reported specs. The display pairs 2K resolution with 185Hz Tipster Digital Chat Station says the handset has a “fully equipped” new screen. T",
-    "link": "https://ximitimes.com/redmi-2nm-flagship-leak-points-to-a-2k-185hz-screen-101962/",
-    "date": "2026-11-30T22:12:11.000Z",
-    "source": "XimiTime",
-    "image": "https://ximitimes.com/wp-content/uploads/2026/10/REDMI-K100-White-1024x577.webp",
-    "category": "software",
-    "updateType": "update",
-    "device": "REDMI 2nm flagship",
-    "isUpdate": true
-  },
-  {
-    "title": "REDMI 2nm flagship leak points to a 2K 185Hz screen",
-    "description": "A new leak describes a REDMI flagship with a 2K display running at up to 185Hz. The phone’s name and launch timing are unknown, and REDMI hasn’t confirmed the reported specs. The display pairs 2K resolution with 185Hz Tipster Digital Chat Station says the handset has a “fully equipped” new screen. T",
-    "link": "https://ximitime.com/redmi-2nm-flagship-leak-points-to-a-2k-185hz-screen-101962/",
-    "date": "2026-11-30T22:12:11.000Z",
-    "source": "XimiTime",
-    "image": "https://ximitime.com/wp-content/uploads/2026/10/REDMI-K100-White-1024x577.webp",
-    "category": "software",
-    "updateType": "update",
-    "device": "REDMI 2nm flagship",
-    "isUpdate": true
-  },
-  {
-    "title": "Xiaomi 5C Charger Leak Shows 800A Label on White Charging Unit",
-    "description": "A factory photo shared by blogger @神店通缉令 appears to show a Xiaomi-branded 5C charging unit with “800A” printed on the front. It hints that Xiaomi may be preparing its own charging hardware, but doesn’t confirm a rollout plan or the charger’s output specifications. The leaked unit carries 5C and 800A",
-    "link": "https://ximitime.com/xiaomi-5c-charger-leak-shows-800a-label-on-white-charging-unit-101965/",
-    "date": "2026-11-30T21:55:48.000Z",
-    "source": "XimiTime",
-    "image": "https://ximitime.com/wp-content/uploads/2026/11/5c-charger-1024x576.jpg",
-    "category": "software",
-    "updateType": "update",
-    "device": "Xiaomi 5",
-    "isUpdate": true
-  },
-  {
-    "title": "Leak estimates Xiaomi 18 Fold sales at about 126,100 units",
-    "description": "A China-focused phone market blogger estimates that the Xiaomi 18 Fold sold roughly 126,100 units through the week ending November 15, 2026. That’s a reported estimate, not an official Xiaomi sales tally. The estimate covers sales through November 15 The figure comes from blogger @RD观察 and covers 20",
-    "link": "https://ximitime.com/leak-estimates-xiaomi-18-fold-sales-at-about-126100-units-101969/",
-    "date": "2026-11-30T21:49:22.000Z",
-    "source": "XimiTime",
-    "image": "https://ximitime.com/wp-content/uploads/2026/09/xiaomi-18-fold-gold-1024x577.webp",
-    "category": "software",
-    "updateType": "update",
-    "device": "Xiaomi 18",
-    "isUpdate": true
-  },
-  {
-    "title": "华为智慧屏和小米电视哪个好？2026年3个维度说清怎么选+FAQ",
-    "description": "华为智慧屏和小米电视哪个好？2026年3个维度说清怎么选+FAQ",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WU0l3ZEJjblI5MW1YUmI4VmRzelkzbko4bDk3T1hNNnJhMGo3NHFUcTlyOVA4RThqaU5fVEhiMG1mSFNENng1UVpITVJzUHJiYnduYmFvdi1yQ1NBYkdQMW5pZE9pUlhZRHdfNzdxYk84dw?oc=5",
-    "date": "2026-11-30T21:16:28.000Z",
-    "source": "手机新浪网",
-    "image": "https://n.sinaimg.cn/default/f8781c75/20260807/jiadian_005.jpeg",
-    "category": "iot"
-  },
-  {
-    "title": "Xiaomi’s camera app leaves me spoiled for choice, and a little confused",
-    "description": "Xiaomi’s camera app leaves me spoiled for choice, and a little confused",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPclluY1JnTFNGZm0tbUFPMHRuNk9CLWJKaFFRYXZka05CeU15NUotWlBEMi1QdlRLQ0o1NklfVDRlRTlodE1uUXh6ZWU4ZF9tX2I4bF9fMWNPTkZGZXYtZlhnRnFQbmZ3QXRPZ3habkZkaHRteko5Qk1xcHk0elJOVk55Nlo3M1N3OEtrV1VCdGE?oc=5",
-    "date": "2026-11-30T19:27:01.000Z",
-    "source": "Yahoo Tech",
-    "image": "https://s.yimg.com/lo/mysterio/api/9644e271aff0c2e73073289ccdff0c4035a5872338e2771f321ff16bad2b10d3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpreview_articles_177%2F32d8df36b6660945b0abc7153ebc3707.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "广州车展小米展台苏翊鸣苏糖联名车亮相",
-    "description": "广州车展小米展台苏翊鸣苏糖联名车亮相",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9IaWZPYmN3eTBXLS1KZGJrUTcwd0NLNElJVktWNi1fVnZldURUekxRZF9zVVIzeVZPNTFhZVNvUjZyWnY4ZzVCWmdkTUhINmZUSXVnOVZLQ3lydUNvUGZFOHAtTC1uUlRwM1VJemhMbU84OFk?oc=5",
-    "date": "2026-11-30T14:49:13.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd20261129ac/199/w639h360/20261129/2828-ec833fffe7b477fb7e8c15892a3c7282.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "何小鹏带3台IRON逛展并前往小米展台",
-    "description": "何小鹏带3台IRON逛展并前往小米展台",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa1BScDlHOEJTdGh0d0t6ZURaUmtXdm82cUVFRDc5cGxUX2ttbFJleXJ0NHlwSHh1ZHp6TG53Rmo1MF8yOEFyMFRXc0xmVWxxMGdTSU1udVk3LVBXYmhPT1JVMG5FMVh1WDh6UW9vWW83RlVyMlpNQi1oWElia1JSem9R?oc=5",
-    "date": "2026-11-30T14:36:11.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd20261130ac/200/w640h360/20261130/3b57-220cb66a28bb656bf4fd59bee0c3f5d7.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "粤港澳大湾区小米车友聚会2026年圆满结束",
-    "description": "粤港澳大湾区小米车友聚会2026年圆满结束",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UaDlUMWZhaGRNTFNwQUtON2NVZUlVYlNBMHJjeldHY3dBUFMzN1U2VnNIcHJ6RGRMNkgyMV9UUjRHYkJMRjMtakd2VjFtNGw5RWhyQzA3b0hiaHZRQmN4Sm16eHF0MmJwODZIWVQxNmJlN2M?oc=5",
-    "date": "2026-11-30T14:30:14.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd20261130ac/400/w480h720/20261130/bde1-98ae5bd1c8be5534f63616fb3e4f0c1e.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "小米自建5C充电桩实物图曝光",
-    "description": "小米自建5C充电桩实物图曝光",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWE5xZkkwb0NZcGFFSm01VFJTUzFRbnI1Sl9kYTNDWWVOcWNlcTNFa3d6QnlPRWljMXF0OHgtTkE2czJtS3huTVE4SDNfU3hKZ1RhVmJuOFpFRHQ0dEFwRVNvOTl2b010ZWdxMmJYQl9Edl81cVFVQzFtUVJ1QW1vbg?oc=5",
-    "date": "2026-11-30T14:12:10.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/sinakd/sni/120/w1080h1440/20261130/ef22-96d321a7114aac72c0f3e818309d2dd5.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "Why is Xiaomi stock sliding today?",
-    "description": "Why is Xiaomi stock sliding today?",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlR1ak5ZNW1DQU1BYVRpbmszOGJFZUJIMUw5R01XQ01KMExwb29kZzhnTk1sdUctd2NQZkwybkJzTXp1WlpWQ3k3bHc5VjVhUHNxQ2V0eHJ3OWhEWG9fQU5BVVhtYUtsQTQxWlQyWjEwY0Jmcl83Q0FQTkVsUzhMNDhFSnBJeGUtZzdrUmFETmVnRHFxZ3hvdEoxUQ?oc=5",
-    "date": "2026-11-30T13:24:45.000Z",
-    "source": "Investing.com",
-    "image": "",
-    "category": "phone"
-  },
-  {
-    "title": "卢伟冰问为什么大家都在等小米18 网友：现在的旗舰都偏科",
-    "description": "卢伟冰问为什么大家都在等小米18 网友：现在的旗舰都偏科",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Q1BkVGxKTmdGQ3RuOGxDbk4xYUFVVWVsbU13WFBWOFFhNm5KOXlxUm5MQnEzdmhBWk5WUllzMm9BVHVodkY4a1E3ekFZMUpFak9uYUhnaGQ?oc=5",
-    "date": "2026-11-30T13:16:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261130/333e2415a510465284036cdb47d4856e.png",
-    "category": "people"
-  },
-  {
-    "title": "Late Start: Samsung's first 'bot, GTA VI player numbers hot, Xiaomi Pad Mini shoots it shot, and Lego's stirring the Dune pot",
-    "description": "Late Start: Samsung's first 'bot, GTA VI player numbers hot, Xiaomi Pad Mini shoots it shot, and Lego's stirring the Dune pot",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdlJXb1JMdVp3NVVVTHR3Ty1uX2xvOC1MOWhTdTI1MlF3NGpWOTJiUE91cmkxeUk5OHNPRVNUQ0trc2x3ME9majVmM0RfZ0ZVUHFmN011ZGU4VGZjby04VTZMVHVzTW0tTnJ3UldkUlhWRnB5eTJJTGxNQUMxNnhiWmRiMFpnNDZOMWNyTEpVYUV5UlhBV1hsQllpWS10d3hOWFVITXFVeEplaW1acU1RQUw4WUlyZHVCamhuUW1ZU2lzdE1nZzg5NU9BTkd4N1E5aGQ5LXRQWk93dnFDTUJRR0NwLXU?oc=5",
-    "date": "2026-11-30T13:11:12.000Z",
-    "source": "Stuff South Africa",
-    "image": "https://stuff.co.za/wp-content/uploads/2026/11/Humanoid-robot-header.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "碧桂园服务、小米集团等今日回购股份丨港股公告精选",
-    "description": "碧桂园服务、小米集团等今日回购股份丨港股公告精选",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbV9yM1E4MzB1MmJOclZZdmNQRW95Z2NaT0xNRXR1eFZsbWpiaGQ5N3FHelMxN1pUWlFIX0xZUFZQZ1kyZEVuTnkwTkZpOXE1OXZDcDh5THlDLXRvTkMxWG9EbDNhUXhzaEZtajZjaHVKbVJ1b3Utc3BWRGJDZXZDZ0RrdC1ydjUwREFKVHBLcw?oc=5",
-    "date": "2026-11-30T13:08:00.000Z",
-    "source": "21财经",
-    "image": "",
-    "category": "phone"
-  },
-  {
-    "title": "小米、海信、海尔回应“电视仍有开机广告”",
-    "description": "小米、海信、海尔回应“电视仍有开机广告”",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xVHZLOC15Uld5d3EwMEpMb1ZOY2JTN2tVeUlPbkljd1NnNU5PQ3B0Q2xHbDVOSGlYem9udU1POTczNTZ1YkNCalF1VHZFVV9aeERsQVBVQnRuNHRna2gw?oc=5",
-    "date": "2026-11-30T12:42:40.000Z",
-    "source": "新湖南",
-    "image": "",
-    "category": "iot"
-  },
-  {
-    "title": "【网通社快报】小米在欧洲多国招募汽车经销商 计划2027年第三季度进入德国市场",
-    "description": "【网通社快报】小米在欧洲多国招募汽车经销商 计划2027年第三季度进入德国市场",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zbHkxcEM0SWNOS0ZJN0ZQRF9DSVdVWThGVkVrQUUtRU8ya1dGXzh0X0N5cTRHTzFzVFl4UGt3VVJmOHFSR2FmalpjYTA?oc=5",
-    "date": "2026-11-30T12:32:22.000Z",
-    "source": "凤凰网汽车",
-    "image": "https://x0.ifengimg.com/res/2026/DE1E3C49A34D1113A3E3401E2EF6F6471DBCDEC4_size17_w600_h400.png",
-    "category": "phone"
-  },
-  {
-    "title": "【网通社快报】小米澎程N70亮相第二十四届广州车展 售价20.99万元起",
-    "description": "【网通社快报】小米澎程N70亮相第二十四届广州车展 售价20.99万元起",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uV3V1TnpNZmVFRnZNUXV6c3JrbURvVC1aV1N6aW9CdDR0RG1pNUJTcF9NVFRXWHlMeDc2VUk4dGNCWG84NlkzWFM3RkU?oc=5",
-    "date": "2026-11-30T12:25:35.000Z",
-    "source": "凤凰网汽车",
-    "image": "https://x0.ifengimg.com/res/2026/4FECDE3796C1BF837F35B32BDCC77DDA32950701_size75_w1024_h683.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "REDMI Turbo 6 Max may bring an 11,000mAh battery to a big-screen phone",
-    "description": "A new leak says the REDMI Turbo 6 Max could pair a 7-inch 2K display with an unusually large 11,000mAh battery. The tip also mentions a Dimensity 9-series processor and symmetrical speakers. Xiaomi hasn’t confirmed the phone or any of its specifications. The leak pairs a rare screen size with a huge",
-    "link": "https://ximitime.com/redmi-turbo-6-max-may-bring-an-11000mah-battery-to-a-big-screen-phone-101959/",
-    "date": "2026-11-30T11:46:15.000Z",
-    "source": "XimiTime",
-    "image": "https://ximitime.com/wp-content/uploads/2026/01/REDMI-Turbo-5-Max-Orange-1024x572.jpg",
-    "category": "software",
-    "updateType": "update",
-    "device": "REDMI Turbo 6",
-    "isUpdate": true
-  },
-  {
-    "title": "4B！小米开源灵感球背后模型，一句话圈图还能推理",
-    "description": "4B！小米开源灵感球背后模型，一句话圈图还能推理",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWdqdldOSkhQYjJvMzlmNUF4NmYtVTdkMmhDUk43Zjl3dVd0cVRmeHQ4TUZ0akJMc2dDY19hU2NQb1MweDhKaklPbkFiNllueFVLUFRsV1FKN0tUcnZvVEtINWFaM0dncExXWnFUNUZtdWktU3lzUFFxWFdCU3lrMlZrY3RIOVBL?oc=5",
-    "date": "2026-11-30T11:37:35.000Z",
-    "source": "Sohu",
-    "image": "https://q3.itc.cn/q_70/images03/20261130/4834d37e17d84c21ab81be236f91a280.jpeg",
-    "category": "iot"
-  },
-  {
-    "title": "Xiaomi’s next compact tablet could give the iPad Mini a serious rival",
-    "description": "Xiaomi’s next compact tablet could give the iPad Mini a serious rival",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb25zVGhvenJJam1qUThhbFplVGRhVnJpbGEzWktrTno1THZSVVJiWFZmMkpUYm4zeW9kYjQyZHFWYzRaT0FSVmw1R1p4SnNFRGN4VUo5dklrMFNMSG1QazRWd3hkS3p1bmNsMkREZVZ4MklGYmw3b2hHYnV4eXkydjh0RlNxZmhuZXRKT3lLU2lwR01WZlpCcGF0aGs3aV84RnU0LU11aw?oc=5",
-    "date": "2026-11-30T11:07:42.000Z",
-    "source": "Trusted Reviews",
-    "image": "https://www.trustedreviews.com/wp-content/uploads/sites/7/2026/11/c8fa75c1-cf11-4fa1-a25b-4a0254858d7c.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "司法部邀请雷军、张凌赫等七人为“2026大家说宪法”讲述者",
-    "description": "司法部邀请雷军、张凌赫等七人为“2026大家说宪法”讲述者",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10cTF6NFRsWV9vMTBxcTFtcjZlbElyM1ZPQ2M0Z2tPd0FxYkU4Ynlqaklhb0F0V096aGpmQmdZajNqUkhnTzJ0QTBlMFI1SVBLMGhROHpxZFF5YXhma0lncA?oc=5",
-    "date": "2026-11-30T10:55:09.000Z",
-    "source": "ThePaper.cn",
-    "image": "https://imgpai.thepaper.cn/newpai/image/media/1796030104657_sSsBPz_1796030104937.jpg",
-    "category": "people"
-  },
-  {
-    "title": "Xiaomi 18 Fold sales surpass 126,000 units in China",
-    "description": "Xiaomi 18 Fold sales surpass 126,000 units in China",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SXlvcVBfcXpCZTd3dzFEVEdiQVNYM0YtUlNLNGhFVlM0S3RXbEdiYUVCVm9Tdk1UblB6ZnIzbkxyaXJxXzRJZGw1MldVUy1ORTBLV3pLNUhpZ3lNMzBuTmYwcE9TYkpITl9B?oc=5",
-    "date": "2026-11-30T10:37:53.000Z",
-    "source": "Kursiv Media Узбекистан",
-    "image": "https://cdnnow-uz.kursiv.media/wp-content/uploads/2026/11/d1f5b69751138a6746af.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "手机AI实现指哪问哪！小米开源40亿参数多模态模型Xiaomi-Lens-0",
-    "description": "手机AI实现指哪问哪！小米开源40亿参数多模态模型Xiaomi-Lens-0",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GMFRyWmtlQm0zNUxZb05GdXZwTlVfd2ZzcDFHcEFjU0JNcnIxYjEyQ2xkNkRtRk5xVzNqQWI0YThKd0w4bHFtX2ozellRUGVadEZBYXRnTzM?oc=5",
-    "date": "2026-11-30T10:37:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261130/d14d280d9cbf4e76a9de5e029820ce9b.png",
-    "category": "phone"
-  },
-  {
-    "title": "NEW ID turns unsold FAST ad time into TV shopping, widens distribution through VIZIO and Xiaomi",
-    "description": "NEW ID turns unsold FAST ad time into TV shopping, widens distribution through VIZIO and Xiaomi",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42d0dsVDFBWm1KTnMtd2MtTUdJUE9BWEM4OEF0OFFwZ0xGeGlBUzRzWWV2TXRQY0NFLVlpVVhSbW9mR1pfZXlnYXZJUnEtM0dtNHVIVUFHWEZUNkFMbjZFMEFrY21kSVhMTVE?oc=5",
-    "date": "2026-11-30T10:30:12.000Z",
-    "source": "K-EnterTech Hub",
-    "image": "https://cdn.media.bluedot.so/bluedot.kentertechhub/2026/11/vtxz8q_202611301035.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "小米汽车电池负责人：车企应该和动力电池上下游拧成一股绳",
-    "description": "小米汽车电池负责人：车企应该和动力电池上下游拧成一股绳",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pUUlKUXlnRFIwelBoZ3E5Y2RmWWJWbjM4ZTdwUHZzUXB4WHAyTUwwT3c1NEUxbTBVOEhzaHhIWVJmZnZWYkZCdEpYQWY?oc=5",
-    "date": "2026-11-30T09:44:03.000Z",
-    "source": "凤凰网科技",
-    "image": "https://x0.ifengimg.com/ucms/2026_49/C593FD9F27C24F446D6CE1E473A98073FA3DFACB_size53_w469_h264.jpg",
-    "category": "auto"
-  },
-  {
-    "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0",
-    "description": "小米开源 4B 多模态模型 Xiaomi-Lens-0",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lU2xScXVzN3FLN0tlaHpHemQ0NVJRNy14Wndibkl5WXJyTDlxdnMxbEpyMUV3RnVNcGRRVjU5RUFsbXpDVEtFRXQzelE4djYwVFZhNkZtVXZSQm5zcUE?oc=5",
-    "date": "2026-11-30T09:21:51.000Z",
-    "source": "DoNews",
-    "image": "https://www.donews.com/static/image/logo-donews.jpg",
-    "category": "iot"
-  },
-  {
-    "title": "Xiaomi launches 18 Pro Series globally with rear displays and twin 200MP cameras",
-    "description": "Xiaomi launches 18 Pro Series globally with rear displays and twin 200MP cameras",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZDdJdHZWeVJiY2NDY1JoeDdsbFM1cEpFbTRTcVJQdlA4UVZLT3hIcnI0UlBQdGU3bjRDLXVvODdUN25MbE1rMkMydC1sN0J0TFpxanFmTmR6QXlzSFhKRk9ZQUhTdmMwOFhPdlRSUEw3YUpFMERmczFSdG44VlJSOUZvZFc1MDBZRmljUTRnZFZ4bE4wNHZHMUFLanBFM242UFh2NUZZVURBRjdtdXp1R05wR2lNRVhRaWxBNW9aaHg?oc=5",
-    "date": "2026-11-30T08:22:10.000Z",
-    "source": "Telecompaper",
-    "image": "https://ik.imagekit.io/tp/20220203-xiaomi-logo.png",
-    "category": "phone"
-  },
-  {
-    "title": "【大咖观点】小米雷军：“AI+ 手机”“AI+ 具身智能机器人”等有很大想象空间，未来三四年会诞生颠覆性时刻",
-    "description": "【大咖观点】小米雷军：“AI+ 手机”“AI+ 具身智能机器人”等有很大想象空间，未来三四年会诞生颠覆性时刻",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUnUxeUJlU3M5OEN3VXZxYV9iWDBqWHpiWG44d0hVMmVnZU1pd1RqODJTZE5SY3RtWk5rX3J0ZnZPYWJHTUpGYlFBZmJhcXNfMnphZXNsSlJ3TkJBcnJIODNPZENFOExRbXJGU3pOU283THhETG02QnViSnBneE0?oc=5",
-    "date": "2026-11-30T08:13:05.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/front20261130ac/224/w1280h544/20261130/b54b-5efebed15ca2afb6ebca6f56fe34c42b.jpg",
-    "category": "people"
-  },
-  {
-    "title": "小米电视等仍有开机广告？最新回应-中国吉林网",
-    "description": "小米电视等仍有开机广告？最新回应-中国吉林网",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41bmJxaTJkT3BkQjRLeHFBd1lPanl3d25WTzVZR0ZIdFI2cXFMd2JUclVzWWpnRmtwNTdqVXM2XzFhc05fbWFpZS1NLW55U0xyY2V0NGxHdl9QbWN0?oc=5",
-    "date": "2026-11-30T08:12:00.000Z",
-    "source": "第一新闻",
-    "image": "",
-    "category": "iot"
-  },
-  {
-    "title": "山顶内场都试过：vivo X500、小米18 Pro Max、OPPO Find X10演唱会拍摄横评",
-    "description": "山顶内场都试过：vivo X500、小米18 Pro Max、OPPO Find X10演唱会拍摄横评",
-    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ292czlIM2stTnZtWG5sb0M5cUYyQUluTFdISTNJZGRTc3EzUXNmMnhDZDlsUHU2UFRPQVk3ekRncDJUa0dDZU9rYVlyOWlwdEpEczkyODFLYVNnbjUtQV96Q2VfVkEtQ0tQUGE0SWNjcHAyeWJNb0dyUGZWQ19rcQ?oc=5",
-    "date": "2026-11-30T07:59:03.000Z",
-    "source": "手机新浪网",
-    "image": "http://n.sinaimg.cn/gp/410/w690h520/20261026/ebb2-7fe02b0f929b61b1baeffee9bb946c34.jpg",
-    "category": "phone"
-  },
-  {
-    "title": "HyperOS 4正式版新一批推送：覆盖多款老机型_热点资讯",
-    "description": "HyperOS 4正式版新一批推送：覆盖多款老机型_热点资讯",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzNVpSdEx0SWFtMjl0SzZwSlAzRVpZTmlvbUF4MmN0eks1a2xuTUtDZ2VsUF9rV3pYcFJJXy1sb3VkN1NrcGxwLQ?oc=5",
-    "date": "2026-11-30T07:47:57.000Z",
-    "source": "安兔兔",
-    "image": "https://img.antutu.com/2026/11/30/d07d502509c990029ce8ef5008c2b3fa_Y29tcHJlc3NfZm9ybWF0X2pwZw==.jpg",
-    "category": "software",
-    "updateVersion": "4",
-    "osType": "HyperOS",
-    "updateType": "stable",
-    "isUpdate": true
-  },
-  {
-    "title": "Xiaomi's Q3 revenue reaches CNY 107 billion on higher smartphone selling prices",
-    "description": "Xiaomi's Q3 revenue reaches CNY 107 billion on higher smartphone selling prices",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbDFJWkhLS0VPR2p5anhMMlVqMEhSVkxpRWQ4Ti1WNkh0aEdCWjQ3aE9GTHE0LUFydTR3MF9rLXNMTHB3WGhhUXJYQVRaWmVSTHI2N2cwZkVLRlM1SUVhUEdmbnlkSHFZb0VoVFp0R2gtbUtDVlRhTXg3VUh0N2NkcEUwM05oc0xEalQ0SUZwcEJuV25JQnAzeExScjBiQ0p5eW9NcHJEZGlfbUQ1cW9abU5Hd3ZkNUFRaWstRXh3?oc=5",
-    "date": "2026-11-30T07:45:57.000Z",
-    "source": "Telecompaper",
-    "image": "https://ik.imagekit.io/tp/20220203-xiaomi-logo.png",
-    "category": "phone"
-  },
-  {
-    "title": "张凌赫、雷军、尼格买提·热合曼等七人有新身份",
-    "description": "张凌赫、雷军、尼格买提·热合曼等七人有新身份",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaE9uUTFRenBmem91a3k0ZW0tcVl0djZGUDlxTm9oSVFoSmlvSFNjVzM1eTFscThlZk5wSzB2Z0dkNU1jcE9peXJHTGFfTHhxTUZPS3dkcjBYU3o0T2tnTWdONHJ0VllPWkVqR1dfWU1DMHp6dUpjZ3A0cnRVMzhoeE1ET1FWOHVxWjh2Ny04MA?oc=5",
-    "date": "2026-11-30T07:37:00.000Z",
-    "source": "21财经",
-    "image": "",
-    "category": "people"
-  },
-  {
-    "title": "小米澎湃OS 4正式版新一批推送：REDMI Note 17/15系列等11款设备可升级",
-    "description": "小米澎湃OS 4正式版新一批推送：REDMI Note 17/15系列等11款设备可升级",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vWVBtaTJFZEtVQnRRbUtrTVhKR096YUNjMzBtRmE4TVROTDRXdWgwQ2NCc3VrZG9KcHlFX1VnR3F0UkZnWlI0akVYRi1EdmVkcXE0RFZTeWs?oc=5",
-    "date": "2026-11-30T07:36:00.000Z",
-    "source": "驱动之家",
-    "image": "https://img1.mydrivers.com/img/20261130/d366916a5d604590a366c3d8bd4c62b9.png",
-    "category": "software"
   }
 ]
